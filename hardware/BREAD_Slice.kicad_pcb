@@ -3677,7 +3677,7 @@
 			(uuid "535f5caa-2864-42b8-913f-4c63f6a8921a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_MASTER_LIB}/kmlib-local/3dmodels/Connectors.3dshapes/1990106.stp"
+		(model "${KMLIB_LOCAL}/3dmodels/Connectors.3dshapes/1990106.stp"
 			(offset
 				(xyz -1.249999981 -9.699999664 0.06999999925)
 			)
@@ -13787,7 +13787,7 @@
 			(uuid "4f706d73-f0ab-4c61-a1ee-e457df1d2fd1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_MASTER_LIB}/kmlib-local/3dmodels/Connectors.3dshapes/1990106.stp"
+		(model "${KMLIB_LOCAL}/3dmodels/Connectors.3dshapes/1990106.stp"
 			(offset
 				(xyz -1.249999981 -9.699999664 0.06999999925)
 			)
@@ -17992,7 +17992,7 @@
 			(uuid "c0928153-3b4e-41b3-9443-fcf01060c440")
 		)
 		(embedded_fonts no)
-		(model "${KICAD_MASTER_LIB}/kmlib-local/3dmodels/IC_SMD.3dshapes/SOIC_05WU-7_DIO.step"
+		(model "${KMLIB_LOCAL}/3dmodels/IC_SMD.3dshapes/SOIC_05WU-7_DIO.step"
 			(offset
 				(xyz 0 0 0)
 			)
