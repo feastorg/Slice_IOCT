@@ -9250,7 +9250,7 @@
 				)
 			)
 		)
-	)	(text "Build option B only: D1, C5, C6 DNP by default"
+	)	(text "Build option B only: D2, C5, C6 DNP by default"
 		(exclude_from_sim no)
 		(at 175.768 37.846 0)
 		(effects
@@ -9260,7 +9260,7 @@
 		)
 		(uuid "5e6dbf26-ebbd-49f8-b429-c55e69eb7089")
 	)
-	(text "Default build. Option B: omit U1, L1, C1-C4 and fit D1, C5, C6;\nthe Nano regulator then feeds all 5 V loads (keep them under ~100 mA)."
+	(text "Default build. Option B: omit U1, L1, C1-C4 and fit D2, C5, C6;\nthe Nano regulator then feeds all 5 V loads (keep them under ~100 mA)."
 		(exclude_from_sim no)
 		(at 123.19 115.316 0)
 		(effects
