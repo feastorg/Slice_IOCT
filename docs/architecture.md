@@ -38,12 +38,11 @@ This Slice is designed to be a rugged digital input and output slice that can in
 
 | Signal | Connector | Direction | Voltage | Notes |
 | --- | --- | --- | --- | --- |
-| IN1–IN4 | J3 (`INx+`, `INx-`, `GND` per channel) | Input | 12–30 V | Optocoupler; OFF below ~7 V, ON from 11 V |
+| IN1–IN4 | J3 (`INx+`, `INx-`, `GND` per channel) | Input | 12–30 V | Optocoupler; OFF below ~7 V, ON from 11 V. The `GND` terminals also return wet-contact loads |
 | OUT1–OUT4 | J2 (`OUTx-`, `OUTx+`, `VF` per channel) | Output | ≤30 V DC | Photo-MOSFET relay, 0.7 A, TVS across each |
 | +24 V in, 0 V | J1 pins 1–2 | Power in | 24 V (≤30 V) | Reverse-polarity protected, TVS |
-| GND (load return) | J1 pins 3–4 | Power | — | Return for wet-contact loads |
 | VFIELD source | JP1 | — | — | 1–2 external 24 V, 2–3 bus 12 V; 2 A total |
-| E-stop | Bus pin 6 | Input | 5 V = run | Low turns every output off (Q2) |
+| E-stop | Bus pin 6 | Input | 5 V = run | 1k in, 100k pull-down, buffered by U10 (SN74LVC1G17) to ESTOP_OK; low turns every output off (Q2). JP6 BENCH (open in a Loaf) pulls it high on the bench |
 
 ## 🪛 MCU Pin Mapping
 
@@ -57,7 +56,7 @@ This Slice is designed to be a rugged digital input and output slice that can in
 | A1 | OUT2 | OUT2 | |
 | A2 | OUT3 | OUT3 | |
 | A3 | OUT4 | OUT4 | |
-| D2 | E-stop | ESTOP via R16 (1 k) | Low = stop; read without the internal pull-up |
+| D2 | E-stop | ESTOP_OK via R16 (1 k) | Buffered line; low = stop; read without the internal pull-up |
 | D5 | Status LED | LED | WS2812B data |
 | A4, A5 | I²C | via JP2–JP3 | Solder jumpers JP2–JP5, bridged by default; cut one to isolate that bus line |
 
