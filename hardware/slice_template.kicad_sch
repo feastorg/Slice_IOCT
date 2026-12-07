@@ -4615,17 +4615,6 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 57.15) (xy 205.74 57.15)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 230 5 126 1)
-		)
-		(uuid "081847d9-c7a2-4245-b70a-b87771ba2e6d")
-	)
-	(wire
-		(pts
 			(xy 95.25 81.28) (xy 95.25 63.5)
 		)
 		(stroke
@@ -4943,7 +4932,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 73.66) (xy 67.31 73.66)
+			(xy 29.21 73.66) (xy 38.1 73.66)
 		)
 		(stroke
 			(width 0.2032)
@@ -5762,17 +5751,6 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 57.15) (xy 205.74 71.12)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 230 5 126 1)
-		)
-		(uuid "d83d8551-8903-4041-90dd-f158af62ff79")
-	)
-	(wire
-		(pts
 			(xy 218.44 93.98) (xy 224.79 93.98)
 		)
 		(stroke
@@ -5915,17 +5893,6 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 73.66) (xy 67.31 57.15)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 230 5 126 1)
-		)
-		(uuid "f06dfd64-92e1-4338-afeb-372c6ec95100")
-	)
-	(wire
-		(pts
 			(xy 177.8 53.34) (xy 177.8 50.8)
 		)
 		(stroke
@@ -6007,7 +5974,7 @@
 		)
 		(uuid "33ea1327-de3a-4a31-b84b-ef591014f0a0")
 	)
-	(label "ESTOP"
+	(label "ESTOP_OK"
 		(at 205.74 71.12 0)
 		(effects
 			(font
@@ -9269,5 +9236,37 @@
 			)
 		)
 		(uuid "d97cd5ac-b1fe-407b-a3dc-747a26734242")
+	)
+	(hierarchical_label "ESTOP_OK"
+		(shape input)
+		(at 267.97 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "90f625c6-2d34-4de1-9a6a-1ffc20d5282c")
+	)
+	(label "ESTOP_OK"
+		(at 254 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ea7eeea8-ffb8-4b68-abe1-1f2f4342cbd0")
+	)
+	(wire
+		(pts
+			(xy 254 146.05) (xy 267.97 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 194 0 1)
+		)
+		(uuid "e504da0b-391c-48b4-ab90-a818e4517156")
 	)
 )
