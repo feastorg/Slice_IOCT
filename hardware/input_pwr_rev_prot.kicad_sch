@@ -2528,7 +2528,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fdc5f182-de2e-4f3d-9aff-979e213e4210")
-		(property "Reference" "C7"
+		(property "Reference" "C10"
 			(at 71.12 119.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2592,7 +2592,7 @@
 		(instances
 			(project "BREAD_Slice"
 				(path "/66043bca-a260-4915-9fce-8a51d324c687/2fc3e555-07d7-44ca-9332-cea1fde8760a"
-					(reference "C7")
+					(reference "C10")
 					(unit 1)
 				)
 			)

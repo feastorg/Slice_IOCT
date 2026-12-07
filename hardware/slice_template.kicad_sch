@@ -2152,7 +2152,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "KMLib_IC_Digital:WS2812B_5050_RGB_LED"
+		(symbol "KMLib_IC_Digital:WS2812B_4020_RGB_LED"
 			(pin_names
 				(offset 0.254)
 			)
@@ -2161,7 +2161,7 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D2"
+			(property "Reference" "D"
 				(at 7.874 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2171,7 +2171,7 @@
 					)
 				)
 			)
-			(property "Value" "WS2812B_5050_RGB_LED"
+			(property "Value" "WS2812B_4020_RGB_LED"
 				(at 9.906 -6.604 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2181,7 +2181,7 @@
 					)
 				)
 			)
-			(property "Footprint" "KMLib_IC_SMD:WS2812-5050-4PIN"
+			(property "Footprint" "KMLib_IC_SMD:WS2812B-4020"
 				(at -16.51 -8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2193,7 +2193,7 @@
 					(justify left top)
 				)
 			)
-			(property "Datasheet" "https://cdn.sparkfun.com/datasheets/BreakoutBoards/WS2812B.pdf"
+			(property "Datasheet" "https://www.lcsc.com/product-detail/C965557.html"
 				(at -33.02 -10.795 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2205,7 +2205,7 @@
 					(justify left top)
 				)
 			)
-			(property "Description" "RGB LED with integrated controller"
+			(property "Description" "Worldsemi WS2812B-4020 side-emitting RGB LED with integrated controller, 4.0 x 2.0 mm, one-wire 800 kbit/s GRB, VDD 3.7 to 5.3 V"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2216,18 +2216,7 @@
 					)
 				)
 			)
-			(property "PROD_ID" "DIO-12503"
-				(at 0 -13.97 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "SparkFun RGB LED NeoPixel addressable WS2812 APA102"
+			(property "ki_keywords" "RGB LED NeoPixel addressable WS2812B-4020 side-emitting side-view"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2238,7 +2227,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "LED*WS2812*PLCC*5.0x5.0mm*P3.2mm*"
+			(property "ki_fp_filters" "WS2812B-4020*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2249,7 +2238,7 @@
 					)
 				)
 			)
-			(symbol "WS2812B_5050_RGB_LED_0_0"
+			(symbol "WS2812B_4020_RGB_LED_0_0"
 				(text "RGB"
 					(at 2.286 -4.191 0)
 					(effects
@@ -2259,7 +2248,7 @@
 					)
 				)
 			)
-			(symbol "WS2812B_5050_RGB_LED_0_1"
+			(symbol "WS2812B_4020_RGB_LED_0_1"
 				(polyline
 					(pts
 						(xy 1.27 -2.54) (xy 1.778 -2.54)
@@ -2356,7 +2345,7 @@
 					)
 				)
 			)
-			(symbol "WS2812B_5050_RGB_LED_1_1"
+			(symbol "WS2812B_4020_RGB_LED_1_1"
 				(pin power_in line
 					(at 0 7.62 270)
 					(length 2.54)
@@ -2367,7 +2356,7 @@
 							)
 						)
 					)
-					(number "1"
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2385,7 +2374,7 @@
 							)
 						)
 					)
-					(number "2"
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2403,7 +2392,7 @@
 							)
 						)
 					)
-					(number "3"
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2421,7 +2410,7 @@
 							)
 						)
 					)
-					(number "4"
+					(number "1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4626,17 +4615,6 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 57.15) (xy 205.74 57.15)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 230 5 126 1)
-		)
-		(uuid "081847d9-c7a2-4245-b70a-b87771ba2e6d")
-	)
-	(wire
-		(pts
 			(xy 95.25 81.28) (xy 95.25 63.5)
 		)
 		(stroke
@@ -4954,7 +4932,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 73.66) (xy 67.31 73.66)
+			(xy 29.21 73.66) (xy 38.1 73.66)
 		)
 		(stroke
 			(width 0.2032)
@@ -5773,17 +5751,6 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 57.15) (xy 205.74 71.12)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 230 5 126 1)
-		)
-		(uuid "d83d8551-8903-4041-90dd-f158af62ff79")
-	)
-	(wire
-		(pts
 			(xy 218.44 93.98) (xy 224.79 93.98)
 		)
 		(stroke
@@ -5926,17 +5893,6 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 73.66) (xy 67.31 57.15)
-		)
-		(stroke
-			(width 0.2032)
-			(type default)
-			(color 230 5 126 1)
-		)
-		(uuid "f06dfd64-92e1-4338-afeb-372c6ec95100")
-	)
-	(wire
-		(pts
 			(xy 177.8 53.34) (xy 177.8 50.8)
 		)
 		(stroke
@@ -6018,7 +5974,7 @@
 		)
 		(uuid "33ea1327-de3a-4a31-b84b-ef591014f0a0")
 	)
-	(label "ESTOP"
+	(label "ESTOP_OK"
 		(at 205.74 71.12 0)
 		(effects
 			(font
@@ -6947,7 +6903,7 @@
 				)
 			)
 		)
-		(property "Footprint" "KMLib_Boards_Modules:Arduino_Nano"
+		(property "Footprint" "KMLib_Boards_Modules:Arduino_Nano_Headers"
 			(at 237.49 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -7574,7 +7530,7 @@
 		)
 	)
 	(symbol
-		(lib_id "KMLib_IC_Digital:WS2812B_5050_RGB_LED")
+		(lib_id "KMLib_IC_Digital:WS2812B_4020_RGB_LED")
 		(at 173.99 133.35 0)
 		(mirror y)
 		(unit 1)
@@ -7585,27 +7541,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ccc19f9-5973-4c59-b7b0-807c4913baf4")
-		(property "Reference" "D2"
-			(at 166.116 137.16 0)
+		(property "Reference" "D1"
+			(at 175.26 140.462 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "WS2812B_5050"
-			(at 164.084 139.954 0)
+		(property "Value" "WS2812B-4020"
+			(at 175.26 142.748 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" "KMLib_IC_SMD:WS2812-5050-4PIN"
+		(property "Footprint" "KMLib_IC_SMD:WS2812B-4020"
 			(at 190.5 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -7617,7 +7575,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://cdn.sparkfun.com/datasheets/BreakoutBoards/WS2812B.pdf"
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C965557.html"
 			(at 207.01 144.145 0)
 			(hide yes)
 			(show_name no)
@@ -7629,19 +7587,8 @@
 				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller"
+		(property "Description" "Worldsemi WS2812B-4020 side-emitting RGB LED with integrated controller, 4.0 x 2.0 mm, one-wire 800 kbit/s GRB, VDD 3.7 to 5.3 V"
 			(at 173.99 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "PROD_ID" "DIO-12503"
-			(at 173.99 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7666,7 +7613,7 @@
 		(instances
 			(project "BREAD_Slice"
 				(path "/66043bca-a260-4915-9fce-8a51d324c687/a4d66d05-b498-454f-8d54-68b671c284b9"
-					(reference "D2")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -7766,7 +7713,7 @@
 		(in_pos_files yes)
 		(dnp yes)
 		(uuid "72002d9d-afeb-497c-aeae-4335dbd4fe90")
-		(property "Reference" "D1"
+		(property "Reference" "D2"
 			(at 160.02 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7850,7 +7797,7 @@
 		(instances
 			(project "BREAD_Slice"
 				(path "/66043bca-a260-4915-9fce-8a51d324c687/a4d66d05-b498-454f-8d54-68b671c284b9"
-					(reference "D1")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -9035,9 +8982,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "23faf529-53d0-4a60-985d-0170c2792ccf")
-		(property "Reference" "C10"
-			(at 158.75 129.54 0)
+		(uuid "dfd066c7-d364-47e5-b309-bc9b4ab7fd4a")
+		(property "Reference" "C7"
+			(at 157.734 125.222 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9047,18 +8994,18 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
-			(at 158.75 132.08 0)
+		(property "Value" "100n 50V X7R"
+			(at 157.734 127.254 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 156.21 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -9080,7 +9027,7 @@
 				)
 			)
 		)
-		(property "Description" "Unpolarized capacitor, small symbol"
+		(property "Description" ""
 			(at 156.21 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -9092,15 +9039,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "5513bd79-167e-4aea-bbc2-4b3fac5bbf07")
+			(uuid "383aa96b-c19e-4bcc-99fa-0bb8638bac10")
 		)
 		(pin "2"
-			(uuid "7a8a4960-43f0-44e8-8113-0e3b3f7c2798")
+			(uuid "5829217f-7fdf-4f39-abc0-224e230b6e2f")
 		)
 		(instances
 			(project "BREAD_Slice"
 				(path "/66043bca-a260-4915-9fce-8a51d324c687/a4d66d05-b498-454f-8d54-68b671c284b9"
-					(reference "C10")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -9270,7 +9217,7 @@
 				)
 			)
 		)
-	)	(text "Build option B only: D1, C5, C6 DNP by default"
+	)	(text "Build option B only: D2, C5, C6 DNP by default"
 		(exclude_from_sim no)
 		(at 175.768 37.846 0)
 		(effects
@@ -9280,7 +9227,7 @@
 		)
 		(uuid "5e6dbf26-ebbd-49f8-b429-c55e69eb7089")
 	)
-	(text "Default build. Option B: omit U1, L1, C1-C4 and fit D1, C5, C6;\nthe Nano regulator then feeds all 5 V loads (keep them under ~100 mA)."
+	(text "Default build. Option B: omit U1, L1, C1-C4 and fit D2, C5, C6;\nthe Nano regulator then feeds all 5 V loads (keep them under ~100 mA)."
 		(exclude_from_sim no)
 		(at 123.19 115.316 0)
 		(effects
@@ -9289,5 +9236,37 @@
 			)
 		)
 		(uuid "d97cd5ac-b1fe-407b-a3dc-747a26734242")
+	)
+	(hierarchical_label "ESTOP_OK"
+		(shape input)
+		(at 267.97 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "90f625c6-2d34-4de1-9a6a-1ffc20d5282c")
+	)
+	(label "ESTOP_OK"
+		(at 254 146.05 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ea7eeea8-ffb8-4b68-abe1-1f2f4342cbd0")
+	)
+	(wire
+		(pts
+			(xy 254 146.05) (xy 267.97 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 0 194 0 1)
+		)
+		(uuid "e504da0b-391c-48b4-ab90-a818e4517156")
 	)
 )

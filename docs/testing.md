@@ -35,9 +35,11 @@ Each checks a change made in r2 ([revision plan](revision-r2.md)).
 | Reversed input | Apply 24 V with `IN1+` negative | No damage; D9 stays low |
 | Input resistor heat | 30 V on an input for 10 min | R3/R5/R7/R9 warm, not hot (0.19 W in a 0.25 W 1206) |
 | E-stop interlock | Outputs on, then pull bus pin 6 low | All four relays open; firmware still reads D2 low |
+| E-stop open line | Outputs on, then unplug the bus E-stop (pin 6 floating) | All four relays open; D2 reads low |
+| BENCH link | Off the Loaf, bridge JP6 | ESTOP_OK high; outputs follow A0–A3 |
 | Field supply reversed | Reverse the 24 V supply on J1 | Nothing conducts, no damage; C8 sees no reverse voltage |
 | VFIELD source | JP1 on 1–2, then 2–3 | `VF` terminals at the J1 supply, then at the bus 12 V |
-| Wet output | `VF` linked to `OUT1+`, load from `OUT1-` to J1 GND | Load switches with A0 |
+| Wet output | `VF` linked to `OUT1+`, load from `OUT1-` to a J3 `GND` terminal | Load switches with A0 |
 
 ## 🔁 Firmware Regression (if present)
 
