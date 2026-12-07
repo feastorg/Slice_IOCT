@@ -3603,7 +3603,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 181.61) (xy 82.55 181.61)
+			(xy 73.66 181.61) (xy 76.2 181.61)
 		)
 		(stroke
 			(width 0)
@@ -4283,7 +4283,7 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 179.07) (xy 82.55 179.07)
+			(xy 73.66 179.07) (xy 76.2 179.07)
 		)
 		(stroke
 			(width 0)
@@ -6458,7 +6458,7 @@
 	)
 	(symbol
 		(lib_id "KMLib_Connectors:1990973")
-		(at 82.55 179.07 0)
+		(at 76.2 179.07 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6468,7 +6468,7 @@
 		(dnp no)
 		(uuid "a7438cd8-cf6d-449e-83ec-894eaa4e776e")
 		(property "Reference" "J1"
-			(at 92.71 175.26 0)
+			(at 86.36 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6477,8 +6477,8 @@
 				)
 			)
 		)
-		(property "Value" "SPT 2,5/ 2-H-5,0"
-			(at 92.71 185.42 0)
+		(property "Value" "1990973"
+			(at 86.36 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6488,7 +6488,7 @@
 			)
 		)
 		(property "Footprint" "KMLib_Connectors:1990973"
-			(at 82.55 179.07 0)
+			(at 76.2 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6499,7 +6499,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.phoenixcontact.com/us/products/1990973"
-			(at 82.55 179.07 0)
+			(at 76.2 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6510,7 +6510,7 @@
 			)
 		)
 		(property "Description" "PCB terminal block, SPT 2,5/ 2-H-5,0, nominal current: 24 A, rated voltage (III/2): 400 V, nominal cross section: 2.5 mm2, number of potentials: 2, number of rows: 1, number of positions per row: 2, product range: SPT 2,5/..-H, pitch: 5 mm, connection method: Push-in spring connection, mounting: Wave soldering, conductor/PCB connection direction: 0 deg, Pin layout: Linear pinning, Solder pin [P]: 2.5 mm, number of solder pins per potential: 2"
-			(at 82.55 179.07 0)
+			(at 76.2 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6521,7 +6521,7 @@
 			)
 		)
 		(property "Height" "16"
-			(at 82.55 179.07 0)
+			(at 76.2 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6532,7 +6532,7 @@
 			)
 		)
 		(property "Manufacturer_Name" "Phoenix Contact"
-			(at 82.55 179.07 0)
+			(at 76.2 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6543,7 +6543,7 @@
 			)
 		)
 		(property "Manufacturer_Part_Number" "1990973"
-			(at 82.55 179.07 0)
+			(at 76.2 179.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

@@ -1958,7 +1958,7 @@
 				)
 			)
 		)
-		(property "Value" "SPT 2,5/ 2-H-5,0"
+		(property "Value" "1990973"
 			(at 3.4 5.27 90)
 			(layer "F.Fab")
 			(uuid "e56e05c1-f786-493d-b523-28bb76c5f96d")
