@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "dcdf98c8-bf12-4f7f-a180-1390a32d152b")
 	(paper "A4")
+	(title_block
+		(title "SLC_IOCT G3 r1")
+		(date "2026-12")
+		(rev "G3 r1")
+	)
 	(lib_symbols
 		(symbol "Transistor_FET:ZXMP4A16G"
 			(pin_names
@@ -2199,7 +2204,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.8"
 			(at 79.7052 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2222,6 +2227,17 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 78.74 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "EEEFK1J100P"
 			(at 78.74 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -2315,6 +2331,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-07100KL"
+			(at 144.78 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6f08941b-6f0a-4d17-a2d8-f5ebf9bbba27")
 		)
@@ -2342,25 +2369,25 @@
 		(dnp no)
 		(uuid "ecc6f3ae-2a64-48fe-b708-bb4b8492b9bc")
 		(property "Reference" "C9"
-			(at 173.99 95.25 0)
+			(at 171.45 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "100n"
-			(at 173.99 97.79 0)
+		(property "Value" "100n 50V X7R"
+			(at 171.45 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
@@ -2386,6 +2413,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 172.72 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC1206KRX7R9BB104"
 			(at 172.72 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -2539,7 +2577,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 50V X7R"
 			(at 71.12 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2573,6 +2611,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 67.31 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC1206KRX7R9BB104"
 			(at 67.31 120.65 0)
 			(hide yes)
 			(show_name no)

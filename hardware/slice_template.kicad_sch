@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "036a9c01-9729-44e7-aed4-04aeae3c066b")
 	(paper "A4")
+	(title_block
+		(title "SLC_IOCT G3 r1")
+		(date "2026-12")
+		(rev "G3 r1")
+	)
 	(lib_symbols
 		(symbol "Jumper:SolderJumper_2_Bridged"
 			(pin_numbers
@@ -7059,15 +7064,14 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1u"
-			(at 189.992 48.26 0)
+		(property "Value" "100n 50V X7R"
+			(at 185.42 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
@@ -7093,6 +7097,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 193.04 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 193.04 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7219,7 +7234,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100n 50V X7R"
 			(at 132.08 93.9736 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7253,6 +7268,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 129.54 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC1206KRX7R9BB104"
 			(at 129.54 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -7379,8 +7405,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22u 10V"
-			(at 132.08 104.134 0)
+		(property "Value" "22u 16V X5R"
+			(at 125.47 107.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7413,6 +7439,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 129.54 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3216X5R1C226M160AB"
 			(at 129.54 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -7653,7 +7690,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x7.7"
+		(property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.8"
 			(at 176.8348 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -7676,6 +7713,17 @@
 			)
 		)
 		(property "Description" "Polarized capacitor"
+			(at 177.8 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "EEEFK1E470P"
 			(at 177.8 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -7948,6 +7996,17 @@
 				)
 			)
 		)
+		(property "MPN" "DFE322520FD-4R7M=P2"
+			(at 129.54 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b8a5560a-5f47-4c19-ac07-1420cf44228a")
 		)
@@ -8089,13 +8148,13 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22u 10V"
-			(at 142.24 104.1336 0)
+		(property "Value" "22u 16V X5R"
+			(at 136.77 107.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify right)
 			)
@@ -8123,6 +8182,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 139.7 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3216X5R1C226M160AB"
 			(at 139.7 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -8328,7 +8398,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u 25V"
+		(property "Value" "10u 25V X5R"
 			(at 97.79 101.5937 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8362,6 +8432,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 95.25 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "C3216X5R1E106K160AB"
 			(at 95.25 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -8499,7 +8580,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 214.63 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -8522,6 +8603,17 @@
 			)
 		)
 		(property "Description" "Series resistor on the bus e-stop line into the Nano"
+			(at 214.63 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-071KL"
 			(at 214.63 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -9028,6 +9120,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 156.21 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 156.21 130.81 0)
 			(hide yes)
 			(show_name no)

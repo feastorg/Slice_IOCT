@@ -80,6 +80,15 @@ Each output is rated 0.7 A and has a unidirectional TVS diode across it (33 V
 standoff), which is why the outputs switch DC only. Fit a flyback diode across
 an inductive load anyway.
 
+Wet-contact load current returns through J3's `GND` terminals, the board's
+ground pour and the NT2 net tie to J1 pin 2. Each J2/J3 position (Phoenix
+1990106) is rated 2 A nominal, so one load per `GND` terminal (0.7 A) has
+margin, and even the full 2 A VFIELD limit on one terminal stays within the
+rating; spread the returns over the four terminals anyway. The `GND` pads join
+the pour solidly on both layers, and the narrowest copper on the path is NT2's
+2 mm bridge on B.Cu. IPC-2221 asks for about 0.8 mm of 1 oz outer copper for
+2 A at a 10 °C rise.
+
 ### VFIELD (JP1)
 
 JP1 picks where the `VF` terminals take their supply:

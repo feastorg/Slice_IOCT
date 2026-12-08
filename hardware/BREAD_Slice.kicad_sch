@@ -5,7 +5,9 @@
 	(uuid "66043bca-a260-4915-9fce-8a51d324c687")
 	(paper "A3")
 	(title_block
-		(title "SLC_IOCT")
+		(title "SLC_IOCT G3 r1")
+		(date "2026-12")
+		(rev "G3 r1")
 	)
 	(lib_symbols
 		(symbol "KMLib_Connectors:1990973"
@@ -8292,7 +8294,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 297.18 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8315,6 +8317,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 297.18 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-071KL"
 			(at 297.18 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8525,6 +8538,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 307.34 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07100KL"
 			(at 307.34 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -8796,6 +8820,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-0710KL"
+			(at 307.34 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c38b3590-404e-4680-97a8-47855789d551")
 		)
@@ -9047,6 +9082,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 340.36 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 340.36 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -9440,7 +9486,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 353.822 74.93 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9463,6 +9509,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 355.6 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07100KL"
 			(at 355.6 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)

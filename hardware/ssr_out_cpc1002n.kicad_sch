@@ -4,6 +4,11 @@
 	(generator_version "10.0")
 	(uuid "910e4f48-d174-454b-a60a-a898576c42c3")
 	(paper "A4")
+	(title_block
+		(title "SLC_IOCT G3 r1")
+		(date "2026-12")
+		(rev "G3 r1")
+	)
 	(lib_symbols
 		(symbol "Device:D_Zener_Small"
 			(pin_numbers
@@ -1024,6 +1029,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 107.95 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC0603FR-071K3L"
 			(at 107.95 93.98 0)
 			(hide yes)
 			(show_name no)
