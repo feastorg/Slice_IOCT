@@ -193,6 +193,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC1206FR-072K7L"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7fc65e46-0100-4971-a4fa-47ea0850ff10")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/237ecdf4-0ec6-4779-9712-21a21e3b44fb/d757ee8d-2a11-49d2-8186-9b616e83843d")
 		(sheetname "/Isolated Input2/")
 		(sheetfile "isolated_input.kicad_sch")
@@ -1168,11 +1179,11 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:CP_Elec_6.3x7.7"
+	(footprint "Capacitor_SMD:CP_Elec_6.3x5.8"
 		(layer "F.Cu")
 		(uuid "1a610fab-23eb-4f56-8894-e0ae986d5907")
 		(at 137.5 83.575 -90)
-		(descr "SMD capacitor, aluminum electrolytic, Nichicon, 6.3x7.7mm")
+		(descr "SMD capacitor, aluminum electrolytic, Nichicon, 6.3x5.8mm")
 		(tags "capacitor electrolytic")
 		(property "Reference" "C5"
 			(at 0 -4.35 90)
@@ -1221,6 +1232,18 @@
 			)
 		)
 		(property ki_fp_filters "CP_*")
+		(property "MPN" "EEEFK1E470P"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ba014e3d-361f-4d71-a9c3-0c2dcb373621")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a4d66d05-b498-454f-8d54-68b671c284b9/6c120bbe-a53a-424a-94e1-55b510bb55f6")
 		(sheetname "/slice_template/")
 		(sheetfile "slice_template.kicad_sch")
@@ -1587,7 +1610,7 @@
 			(uuid "1ed3e016-ebba-4503-a861-9d19e98bb834")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_6.3x7.7.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_6.3x5.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1658,6 +1681,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-0710KL"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5519edfe-e121-42c4-ab0c-83c2c120950c")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -2938,6 +2972,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC1206FR-072K7L"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1be770e1-a564-455f-b65b-d25728637ef3")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -4550,6 +4595,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0603FR-071K3L"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e681189b-c93c-4f2f-b7f8-e47ab51feee0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ede95e92-9645-4951-913d-957d1bddcd1f/03cde6e9-66d2-40cd-ab65-eba7ea4bab66")
 		(sheetname "/SSR Output4/")
 		(sheetfile "ssr_out_cpc1002n.kicad_sch")
@@ -4692,6 +4749,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0603FR-071K3L"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6203a5d3-6de1-41de-b90f-1752f2274d09")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/042e0971-4702-41b8-9729-b7954d2b29cc/03cde6e9-66d2-40cd-ab65-eba7ea4bab66")
 		(sheetname "/SSR Output3/")
 		(sheetfile "ssr_out_cpc1002n.kicad_sch")
@@ -5710,6 +5779,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d927571-1e45-43a9-95bd-9b8e62e45d39")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/a4d66d05-b498-454f-8d54-68b671c284b9/19edb68e-4fcc-4100-ade6-9d4e4f01ad86")
 		(sheetname "/slice_template/")
 		(sheetfile "slice_template.kicad_sch")
@@ -6513,6 +6594,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0603FR-071K3L"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6daffc69-1355-468a-b9e7-8cb0229fe733")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/e2b8c415-db5d-40c8-93bf-6187a1e8ef98/03cde6e9-66d2-40cd-ab65-eba7ea4bab66")
 		(sheetname "/SSR Output2/")
 		(sheetfile "ssr_out_cpc1002n.kicad_sch")
@@ -7084,6 +7177,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0603FR-0722KL"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aafdc825-64b6-46b6-bb4e-30312c2d36c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/4214154c-51ea-452d-92fc-56119205d2c3/a71f23ca-44e5-4d21-ac5e-4e2e642c1fde")
 		(sheetname "/Isolated Input4/")
 		(sheetfile "isolated_input.kicad_sch")
@@ -9696,6 +9801,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC1206FR-072K7L"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "49d7c768-3b91-4e6e-9414-fee4d3c5e551")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/b64880f2-481d-450b-a976-c6882ac5d67f/d757ee8d-2a11-49d2-8186-9b616e83843d")
 		(sheetname "/Isolated Input3/")
 		(sheetfile "isolated_input.kicad_sch")
@@ -10115,6 +10231,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0603FR-07100KL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a2e6a2a1-3dd8-4664-b2f3-16e22b3fb1de")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/2fc3e555-07d7-44ca-9332-cea1fde8760a/d4f762d1-33e1-454c-8ae6-1ad6c127c621")
 		(sheetname "/Input Power Protection/")
 		(sheetfile "input_pwr_rev_prot.kicad_sch")
@@ -10315,6 +10443,18 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "CC1206KRX7R9BB104"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d0420451-7804-449f-8573-54ada53f7034")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/2fc3e555-07d7-44ca-9332-cea1fde8760a/fdc5f182-de2e-4f3d-9aff-979e213e4210")
 		(sheetname "/Input Power Protection/")
 		(sheetfile "input_pwr_rev_prot.kicad_sch")
@@ -11053,6 +11193,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0603FR-0722KL"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed0a974c-56b9-487b-8668-8a2f14ca6583")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/b64880f2-481d-450b-a976-c6882ac5d67f/a71f23ca-44e5-4d21-ac5e-4e2e642c1fde")
 		(sheetname "/Isolated Input3/")
 		(sheetfile "isolated_input.kicad_sch")
@@ -12718,6 +12870,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC1206FR-072K7L"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6779f67e-17f8-4b9c-a053-3e9f8da6348a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(path "/4214154c-51ea-452d-92fc-56119205d2c3/d757ee8d-2a11-49d2-8186-9b616e83843d")
 		(sheetname "/Isolated Input4/")
 		(sheetfile "isolated_input.kicad_sch")
@@ -13815,11 +13978,11 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:CP_Elec_6.3x7.7"
+	(footprint "Capacitor_SMD:CP_Elec_6.3x5.8"
 		(layer "F.Cu")
 		(uuid "dea05be5-1893-4bfb-bf1f-9e649dde960a")
 		(at 172.75 119)
-		(descr "SMD capacitor, aluminum electrolytic, Nichicon, 6.3x7.7mm")
+		(descr "SMD capacitor, aluminum electrolytic, Nichicon, 6.3x5.8mm")
 		(tags "capacitor electrolytic")
 		(property "Reference" "C8"
 			(at 0 0 90)
@@ -13874,6 +14037,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "EEEFK1J100P"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f6414851-fa54-477c-ab6e-9c6456315325")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -14241,7 +14415,7 @@
 			(uuid "f36a42f5-7670-4e94-944e-070949fb4e45")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_6.3x7.7.step"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/CP_Elec_6.3x5.8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14306,6 +14480,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0603FR-071K3L"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8122694e-fd45-45a5-b6d3-4d0e01285851")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/ed7833cb-3235-4c08-a5c0-99570f082658/03cde6e9-66d2-40cd-ab65-eba7ea4bab66")
 		(sheetname "/SSR Output1/")
 		(sheetfile "ssr_out_cpc1002n.kicad_sch")
@@ -14986,6 +15172,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0603FR-0722KL"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "42d390c2-07b8-4b8c-80f3-b29794e1b8b9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/f4bc6ab1-c08e-4bad-8836-4e168b2fbdc6/a71f23ca-44e5-4d21-ac5e-4e2e642c1fde")
 		(sheetname "/Isolated Input1/")
 		(sheetfile "isolated_input.kicad_sch")
@@ -15186,6 +15384,18 @@
 			)
 		)
 		(property ki_fp_filters "R_*")
+		(property "MPN" "RC0603FR-0722KL"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "49f0d827-2b99-4e6a-9e65-ef621afc8de2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/237ecdf4-0ec6-4779-9712-21a21e3b44fb/a71f23ca-44e5-4d21-ac5e-4e2e642c1fde")
 		(sheetname "/Isolated Input2/")
 		(sheetfile "isolated_input.kicad_sch")
@@ -15392,6 +15602,17 @@
 				(font
 					(size 1 1)
 					(thickness 0.15)
+				)
+			)
+		)
+		(property "MPN" "RC0805FR-07100KL"
+			(at 0 0 270)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f3ae2d1b-3323-4854-aa0b-a18fc97e9f15")
+			(effects
+				(font
+					(size 1.27 1.27)
 				)
 			)
 		)
@@ -16587,6 +16808,19 @@
 				(justify mirror)
 			)
 		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "51acc414-006c-44c4-b8d6-85d7f4ae9f6c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/a4d66d05-b498-454f-8d54-68b671c284b9/dfd066c7-d364-47e5-b309-bc9b4ab7fd4a")
 		(sheetname "/slice_template/")
 		(sheetfile "slice_template.kicad_sch")
@@ -16732,6 +16966,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "CC1206KRX7R9BB104"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "404a9b51-b663-4a03-bb9c-9c3dfa2d81a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/a4d66d05-b498-454f-8d54-68b671c284b9/2652242f-bdfd-4285-8d2a-ef528f3cd86e")
 		(sheetname "/slice_template/")
 		(sheetfile "slice_template.kicad_sch")
@@ -17092,6 +17339,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C3216X5R1C226M160AB"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "464b6de8-8d0b-412d-9c4e-5ce9a38dd344")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/a4d66d05-b498-454f-8d54-68b671c284b9/bd6296d5-5edf-4cf1-99fb-e05739a3220a")
 		(sheetname "/slice_template/")
 		(sheetfile "slice_template.kicad_sch")
@@ -18051,6 +18311,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "CC1206KRX7R9BB104"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d6c4bcdc-772f-472c-80ae-b6617b01a90f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/2fc3e555-07d7-44ca-9332-cea1fde8760a/ecc6f3ae-2a64-48fe-b708-bb4b8492b9bc")
 		(sheetname "/Input Power Protection/")
 		(sheetfile "input_pwr_rev_prot.kicad_sch")
@@ -18355,6 +18628,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C3216X5R1C226M160AB"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a5f155c1-7cec-4d46-b3f3-576dbbc72d73")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/a4d66d05-b498-454f-8d54-68b671c284b9/32d4b980-678b-4a51-a970-9fff003bbb30")
 		(sheetname "/slice_template/")
 		(sheetfile "slice_template.kicad_sch")
@@ -18566,6 +18852,17 @@
 					(thickness 0.15)
 				)
 				(justify mirror)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6676fc4e-7486-4d19-89ae-379f2f9c445e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(path "/6fa33d6a-ece1-494c-ac43-de2d3d50af33")
@@ -18992,6 +19289,19 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
+		(property "MPN" "C3216X5R1E106K160AB"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "289fdba8-ec90-48cf-b945-161a21619616")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/a4d66d05-b498-454f-8d54-68b671c284b9/e3782e5b-4fc4-4be7-aca2-72372ad458b1")
 		(sheetname "/slice_template/")
 		(sheetfile "slice_template.kicad_sch")
@@ -19197,6 +19507,19 @@
 			)
 		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
+		(property "MPN" "DFE322520FD-4R7M=P2"
+			(at 0 0 180)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "54ba522b-aa7c-4b28-810e-9bab2e2c8099")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/a4d66d05-b498-454f-8d54-68b671c284b9/aa9de001-57be-438d-986c-720fcbdf25a1")
 		(sheetname "/slice_template/")
 		(sheetfile "slice_template.kicad_sch")

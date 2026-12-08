@@ -1039,6 +1039,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-071K3L"
+			(at 107.95 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "733644c8-75ef-4530-ad75-e8bce652009e")
 		)

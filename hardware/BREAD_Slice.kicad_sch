@@ -8537,6 +8537,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-07100KL"
+			(at 307.34 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "91d90581-db15-48a4-8a86-b4ec53d402f2")
 		)
@@ -8798,6 +8809,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0805FR-0710KL"
+			(at 307.34 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c38b3590-404e-4680-97a8-47855789d551")
 		)
@@ -9049,6 +9071,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 340.36 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0805KRX7R9BB104"
 			(at 340.36 34.29 0)
 			(hide yes)
 			(show_name no)

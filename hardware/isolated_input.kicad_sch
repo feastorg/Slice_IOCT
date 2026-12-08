@@ -1030,6 +1030,17 @@
 				)
 			)
 		)
+		(property "MPN" "RC0603FR-0722KL"
+			(at 137.16 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "dc9bf432-407b-4e8a-a5d4-8b0623c23bf2")
 		)
@@ -1112,6 +1123,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 177.8 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RC1206FR-072K7L"
 			(at 177.8 115.57 0)
 			(hide yes)
 			(show_name no)
