@@ -5,7 +5,7 @@
 	(uuid "66043bca-a260-4915-9fce-8a51d324c687")
 	(paper "A3")
 	(title_block
-		(title "BREAD Slice / I/O Controller / SLC_IOCT")
+		(title "SLC_IOCT G3 r1")
 		(date "2026-12")
 		(rev "G3 r1")
 	)
