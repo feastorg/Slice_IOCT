@@ -17903,32 +17903,6 @@
 			)
 		)
 		(fp_text user "*"
-			(at -1.55575 2.601 180)
-			(unlocked yes)
-			(layer "B.SilkS")
-			(uuid "a494896f-0cd1-4348-8fb4-1ae458772329")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(fp_text user "*"
-			(at -0.4699 1.4224 180)
-			(unlocked yes)
-			(layer "B.Fab")
-			(uuid "b0e7f680-401a-4756-b435-5648adb6129b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
-		(fp_text user "*"
 			(at -0.4699 1.4224 180)
 			(layer "B.Fab")
 			(uuid "cd2ec4a2-a7ec-4e9a-99e0-d0afac45a95f")
