@@ -2347,25 +2347,25 @@
 		(dnp no)
 		(uuid "ecc6f3ae-2a64-48fe-b708-bb4b8492b9bc")
 		(property "Reference" "C9"
-			(at 173.99 95.25 0)
+			(at 171.45 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
-		(property "Value" "100n"
-			(at 173.99 97.79 0)
+		(property "Value" "100n 50V X7R"
+			(at 171.45 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
@@ -2544,7 +2544,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100n 50V X7R"
 			(at 71.12 121.9199 0)
 			(show_name no)
 			(do_not_autoplace no)

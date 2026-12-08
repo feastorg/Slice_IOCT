@@ -7064,15 +7064,14 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1u"
-			(at 189.992 48.26 0)
+		(property "Value" "100n 50V X7R"
+			(at 185.42 46.99 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
@@ -7224,7 +7223,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100nF"
+		(property "Value" "100n 50V X7R"
 			(at 132.08 93.9736 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7384,8 +7383,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22u 10V"
-			(at 132.08 104.134 0)
+		(property "Value" "22u 16V X5R"
+			(at 125.47 107.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8094,13 +8093,13 @@
 				(justify right)
 			)
 		)
-		(property "Value" "22u 10V"
-			(at 142.24 104.1336 0)
+		(property "Value" "22u 16V X5R"
+			(at 136.77 107.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 				(justify right)
 			)
@@ -8333,7 +8332,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u 25V"
+		(property "Value" "10u 25V X5R"
 			(at 97.79 101.5937 0)
 			(show_name no)
 			(do_not_autoplace no)
