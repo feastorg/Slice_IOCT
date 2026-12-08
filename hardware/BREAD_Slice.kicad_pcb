@@ -7,6 +7,11 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "BREAD Slice / I/O Controller / SLC_IOCT")
+		(date "2026-12")
+		(rev "G3 r1")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
@@ -20113,8 +20118,8 @@
 			)
 		)
 	)
-	(gr_text "BREAD Slice\nI/O Controller\nSLC_IOCT\nR2 11-2026"
-		(at 128.525 103.875 270)
+	(gr_text "BREAD Slice\nI/O Controller\nSLC_IOCT\nG3 r1 12-2026"
+		(at 128.525 103.375 270)
 		(layer "F.SilkS")
 		(uuid "5abfd3cf-8b82-409d-b0dd-ab0b45a460bd")
 		(effects
