@@ -1,5 +1,5 @@
-# slice.yaml: BREAD Slice manifest, schema 2.2 (bread-infra spec/slice/slice-manifest-spec.md)
-schema_version: '2.2'
+# slice.yaml: BREAD Slice manifest, schema 2.3 (bread-infra spec/slice/slice-manifest-spec.md)
+schema_version: '2.3'
 id: slice-ioct
 name: Industrial Digital I/O Controller
 summary: PLC-style 4-input 4-output isolated digital I/O slice for 12-24 V field devices.
@@ -17,6 +17,8 @@ hardware:
   mcu:
     form_factor: nano
   core: v1
+  heights:
+    J1: 13.5
 interfaces:
   host:
     address_default: null
