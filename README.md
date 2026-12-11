@@ -116,4 +116,6 @@ line high through R18 (10k) for use off the Loaf; leave it open in a Loaf.
 JP2–JP5 are solder links, bridged by default, between the bus lines (I2C_CLK,
 I2C_DAT, INT, SYNC) and the Nano. Cut one to isolate that line from the Nano.
 
-More in [docs](docs/), including the [r2 revision plan](docs/revision-r2.md).
+More in the [documentation](https://feastorg.github.io/hardware/Slice_IOCT/),
+including the
+[r2 revision plan](https://feastorg.github.io/hardware/Slice_IOCT/revision-r2/).
