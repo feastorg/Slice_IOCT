@@ -20357,7 +20357,7 @@
 		)
 	)
 	(gr_text "J3 IN   1 IN1+  2 IN1-  3 GND | 4-6 IN2 | 7-9 IN3 | 10-12 IN4"
-		(at 135.1 42.8 0)
+		(at 133.9 42.8 0)
 		(layer "F.SilkS")
 		(uuid "ad58b981-87f6-402c-b4d7-a5cf2bce147f")
 		(effects
@@ -20369,7 +20369,7 @@
 		)
 	)
 	(gr_text "J2 OUT  1 OUT1-  2 OUT1+  3 VF | 4-6 OUT2 | 7-9 OUT3 | 10-12 OUT4"
-		(at 135.1 44.6 0)
+		(at 133.9 44.6 0)
 		(layer "F.SilkS")
 		(uuid "ca98227e-8ca9-4fc3-ab5b-c444df390f7b")
 		(effects
@@ -20381,7 +20381,7 @@
 		)
 	)
 	(gr_text "J1 PWR  1 +24V IN  2 0V IN | loads return to J3 GND"
-		(at 135.1 46.4 0)
+		(at 133.9 46.4 0)
 		(layer "F.SilkS")
 		(uuid "040c71e4-6c9b-435c-982a-b7ff19ce662e")
 		(effects
@@ -20393,7 +20393,7 @@
 		)
 	)
 	(gr_text "JP1  1-2: VF = 24V in   2-3: VF = bus 12V   VF 2 A max"
-		(at 135.1 48.2 0)
+		(at 133.9 48.2 0)
 		(layer "F.SilkS")
 		(uuid "2f473dca-1dec-499b-8de3-0c2de31a205b")
 		(effects
