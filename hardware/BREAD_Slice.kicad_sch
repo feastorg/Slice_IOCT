@@ -5562,6 +5562,28 @@
 				)
 			)
 		)
+		(property "MPN" "PEC03SAAN"
+			(at 59.69 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 59.69 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "492f9010-d5b7-4908-b9a8-819e1cb71a10")
 		)
@@ -6257,6 +6279,28 @@
 				(justify left top)
 			)
 		)
+		(property "MPN" "1990106"
+			(at 167.64 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 167.64 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "aefa6b54-96fa-4cfe-9489-5e73b4a22a8f")
 		)
@@ -6707,6 +6751,28 @@
 				)
 			)
 		)
+		(property "MPN" "1990973"
+			(at 76.2 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 76.2 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6abaa7cd-0c61-42bf-af1a-57340c9c6b9a")
 		)
@@ -7022,6 +7088,28 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "MPN" "1990106"
+			(at 167.64 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 167.64 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "2"
@@ -8479,7 +8567,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-071KL"
+		(property "MPN" "0805W8F1001T5E"
+			(at 297.18 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17513"
 			(at 297.18 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8538,7 +8637,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SN74LVC1G17DBV"
+		(property "Value" "74LVC1G17"
 			(at 332.74 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8560,7 +8659,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf"
+		(property "Datasheet" ""
 			(at 327.66 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8582,7 +8681,18 @@
 				)
 			)
 		)
-		(property "MPN" "SN74LVC1G17DBVR"
+		(property "MPN" "74LVC1G17W5-7"
+			(at 327.66 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C151394"
 			(at 327.66 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8700,7 +8810,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-07100KL"
+		(property "MPN" "0805W8F1003T5E"
+			(at 307.34 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C149504"
 			(at 307.34 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -8972,7 +9093,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-0710KL"
+		(property "MPN" "0805W8F1002T5E"
+			(at 307.34 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17414"
 			(at 307.34 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -9245,6 +9377,17 @@
 			)
 		)
 		(property "MPN" "CC0805KRX7R9BB104"
+			(at 340.36 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C49678"
 			(at 340.36 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -9566,7 +9709,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/NDS7002A-D.PDF"
+		(property "Datasheet" ""
 			(at 370.84 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9583,6 +9726,28 @@
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2N7002"
+			(at 365.76 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C8545"
+			(at 365.76 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9671,11 +9836,22 @@
 				)
 			)
 		)
-		(property "MPN" "RC0805FR-07100KL"
+		(property "MPN" "0805W8F1003T5E"
 			(at 355.6 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C149504"
+			(at 355.6 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9966,7 +10142,7 @@
 		)
 		(uuid "43be8fb3-fce5-4b50-b4a6-5b81cc148a9a")
 	)
-	(text "E_STOP high = run. Open, low or unwired: ESTOP_OK is low and Q2 opens\nSSR_RTN, the return of every output relay LED, so no output conducts.\nR17 is 100k, not 1M, for the SN74LVC1G17 input leakage (SCES351Y p.6).\nJP6 BENCH closes the line on the bench only: OPEN IN LOAF.\nR15 holds Q2 off while U10 is unpowered (Ioff, SCES351Y p.6).\nD2 reads ESTOP_OK through R16 1k; firmware cannot override the gate."
+	(text "E_STOP high = run. Open, low or unwired: ESTOP_OK is low and Q2 opens\nSSR_RTN, the return of every output relay LED, so no output conducts.\nR17 is 100k, not 1M, for U10's input leakage (5 uA max).\nJP6 BENCH closes the line on the bench only: OPEN IN LOAF.\nR15 holds Q2 off while U10 is unpowered (Ioff 10 uA max).\nD2 reads ESTOP_OK through R16 1k; firmware cannot override the gate."
 		(exclude_from_sim no)
 		(at 287.02 88.265 0)
 		(effects

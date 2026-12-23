@@ -42,7 +42,7 @@ This Slice is designed to be a rugged digital input and output slice that can in
 | OUT1–OUT4 | J2 (`OUTx-`, `OUTx+`, `VF` per channel) | Output | ≤30 V DC | Photo-MOSFET relay, 0.7 A, TVS across each |
 | +24 V in, 0 V | J1 pins 1–2 | Power in | 24 V (≤30 V) | Reverse-polarity protected, TVS |
 | VFIELD source | JP1 | — | — | 1–2 external 24 V, 2–3 bus 12 V; 2 A total |
-| E-stop | Bus pin 6 | Input | 5 V = run | 1k in, 100k pull-down, buffered by U10 (SN74LVC1G17) to ESTOP_OK; low turns every output off (Q2). JP6 BENCH (open in a Loaf) pulls it high on the bench |
+| E-stop | Bus pin 6 | Input | 5 V = run | 1k in, 100k pull-down, buffered by U10 (74LVC1G17) to ESTOP_OK; low turns every output off (Q2). JP6 BENCH (open in a Loaf) pulls it high on the bench |
 
 ## 🪛 MCU Pin Mapping
 

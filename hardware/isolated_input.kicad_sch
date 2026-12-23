@@ -1030,7 +1030,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-0722KL"
+		(property "MPN" "0603WAF2202T5E"
+			(at 137.16 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C31850"
 			(at 137.16 124.46 0)
 			(hide yes)
 			(show_name no)
@@ -1133,7 +1144,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC1206FR-072K7L"
+		(property "MPN" "1206W4F2701T5E"
+			(at 177.8 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17950"
 			(at 177.8 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -1226,6 +1248,28 @@
 			)
 		)
 		(property "Description" "DC Optocoupler, Vce 35V, CTR 50%, SMDIP-4"
+			(at 151.13 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "LTV-817S-TA1-C"
+			(at 151.13 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C109227"
 			(at 151.13 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -1375,6 +1419,28 @@
 				)
 			)
 		)
+		(property "MPN" "MM3Z6V8T1G"
+			(at 166.37 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C403850"
+			(at 166.37 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "61d32c70-9c8e-4191-865e-c812f1df0a20")
 		)
@@ -1456,6 +1522,28 @@
 			)
 		)
 		(property "Description" "Reverse-input clamp across the optocoupler LED"
+			(at 160.02 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1N4148WS"
+			(at 160.02 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2128"
 			(at 160.02 118.11 0)
 			(hide yes)
 			(show_name no)
