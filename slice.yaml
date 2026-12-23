@@ -19,6 +19,10 @@ hardware:
   core: v1
   heights:
     J1: 13.5
+    U6: 2.5
+    U7: 2.5
+    U8: 2.5
+    U9: 2.5
 interfaces:
   host:
     address_default: null
