@@ -48,7 +48,9 @@ takes.
 ## Status
 
 - Built: not yet built. The silkscreen title reads
-  `BREAD Slice / I/O Controller / SLC_IOCT / R2 11-2026`.
+  `BREAD Slice / I/O Controller / SLC_IOCT / G3 r1 12-2026`.
+- Assembly: snap the JLC panel's rails off and sand the edge before soldering the
+  hand parts; a break-off tab sits partly in front of D1.
 - Tested: no bench records yet.
 - Known issues: see the [open issues](https://github.com/feastorg/Slice_IOCT/issues).
 
@@ -104,7 +106,7 @@ VFIELD is limited to 2 A in total. Taking it from the bus loads the backplane's
 ### E-stop
 
 Bus E_STOP (J4 pin 6) reaches a 100k pull-down (R17) through R14 (1k), so an
-open, low or unplugged line is a stop. U10 (SN74LVC1G17) buffers it to
+open, low or unplugged line is a stop. U10 (74LVC1G17) buffers it to
 ESTOP_OK, which drives Q2: Q2 closes the common return of all four output
 relay LEDs, so a stop, or a Slice pulled from the bus, turns every output off
 whatever the Nano does. The Nano reads ESTOP_OK on D2 through R16 (1k). JP6

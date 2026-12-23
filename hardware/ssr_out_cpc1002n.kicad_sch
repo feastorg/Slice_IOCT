@@ -1039,7 +1039,18 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-071K3L"
+		(property "MPN" "FRC0603F1301TS"
+			(at 107.95 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2906977"
 			(at 107.95 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -1134,6 +1145,28 @@
 		)
 		(property "Description" "MOS FET relay, 60 V, 700 mA AC peak/DC, 0.3 Ohm max, IFT 1 mA max, special SOP 4-pin"
 			(at 123.19 98.806 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "G3VM-61VY4"
+			(at 123.19 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "hand"
+			(at 123.19 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1262,6 +1295,28 @@
 			)
 		)
 		(property "Description" "Unidirectional TVS, 33 V standoff, across the relay output"
+			(at 138.43 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SMF33A_R1_00001"
+			(at 138.43 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C268698"
 			(at 138.43 91.44 0)
 			(hide yes)
 			(show_name no)
