@@ -50,7 +50,9 @@ takes.
 - Built: not yet built. The silkscreen title reads
   `BREAD Slice / I/O Controller / SLC_IOCT / G3 r1 12-2026`.
 - Assembly: snap the JLC panel's rails off and sand the edge before soldering the
-  hand parts; a break-off tab sits partly in front of D1.
+  hand parts; a break-off tab sits partly in front of D1. The hand parts are A1,
+  D1, J1-J4, JP1 and U6-U9. JP1 also needs a 2.54 mm shunt: without one the `VF`
+  terminals are dead.
 - Tested: no bench records yet.
 - Known issues: see the [open issues](https://github.com/feastorg/Slice_IOCT/issues).
 

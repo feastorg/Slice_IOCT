@@ -2423,7 +2423,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "100n 50V X7R"
+		(property "Value" "100n 100V X7R"
 			(at 171.45 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2467,7 +2467,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL31B104KBCNNNC"
+		(property "MPN" "TCC1206X7R104K101FT"
 			(at 172.72 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -2478,7 +2478,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C24497"
+		(property "LCSC" "C697702"
 			(at 172.72 100.33 0)
 			(hide yes)
 			(show_name no)

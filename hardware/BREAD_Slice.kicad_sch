@@ -10142,7 +10142,7 @@
 		)
 		(uuid "43be8fb3-fce5-4b50-b4a6-5b81cc148a9a")
 	)
-	(text "E_STOP high = run. Open, low or unwired: ESTOP_OK is low and Q2 opens\nSSR_RTN, the return of every output relay LED, so no output conducts.\nR17 is 100k, not 1M, for the 74LVC1G17 input leakage (TI SCES351Y p.6).\nJP6 BENCH closes the line on the bench only: OPEN IN LOAF.\nR15 holds Q2 off while U10 is unpowered (Ioff, SCES351Y p.6).\nD2 reads ESTOP_OK through R16 1k; firmware cannot override the gate."
+	(text "E_STOP high = run. Open, low or unwired: ESTOP_OK is low and Q2 opens\nSSR_RTN, the return of every output relay LED, so no output conducts.\nR17 is 100k, not 1M, for U10's input leakage (5 uA max).\nJP6 BENCH closes the line on the bench only: OPEN IN LOAF.\nR15 holds Q2 off while U10 is unpowered (Ioff 10 uA max).\nD2 reads ESTOP_OK through R16 1k; firmware cannot override the gate."
 		(exclude_from_sim no)
 		(at 287.02 88.265 0)
 		(effects

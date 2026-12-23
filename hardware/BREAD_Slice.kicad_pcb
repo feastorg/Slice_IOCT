@@ -18555,7 +18555,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "100n 50V X7R"
+		(property "Value" "100n 100V X7R"
 			(at 0 -1.85 0)
 			(layer "B.Fab")
 			(uuid "87651f3b-14ed-4e5f-a9d9-79e9097c7c53")
@@ -18593,7 +18593,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "CL31B104KBCNNNC"
+		(property "MPN" "TCC1206X7R104K101FT"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -18606,7 +18606,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C24497"
+		(property "LCSC" "C697702"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
