@@ -94,8 +94,9 @@ The return copper is rated for the full 2 A on 1 oz, calculated and not
 measured:
 
 - **Heating:** the narrowest copper is 2.0 mm on B.Cu, from NT2 to J1 pin 2,
-  a rise of about 2 °C at 2 A (IPC-2221). No via carries the current: the
-  `GND` pads of J3 and pin 2 of J1 join the copper on both layers.
+  a rise of about 2 °C at 2 A (IPC-2221). No via has to
+  carry the full current: the `GND` pads of J3 and pin 2 of J1 join the copper on
+  both layers, and the one via left on the J1 side takes about 0.5 A.
 - **Voltage drop:** 11.5 mV from a J3 `GND` terminal to J1 pin 2 at 2 A. The
   board's ground sits about 10 mV above the field supply's 0 V, and less than
   1 mV separates the Nano's ground from the bus socket's side of NT1.
