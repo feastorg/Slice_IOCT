@@ -7907,7 +7907,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/mf-msmf.pdf"
+		(property "Datasheet" ""
 			(at 46.99 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7929,7 +7929,7 @@
 				)
 			)
 		)
-		(property "MPN" "MF-MSMF260/16X-2"
+		(property "MPN" "MINISMDC260F/16-2"
 			(at 46.99 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7940,7 +7940,7 @@
 				)
 			)
 		)
-		(property "LCSC" "hand"
+		(property "LCSC" "C16490"
 			(at 46.99 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)

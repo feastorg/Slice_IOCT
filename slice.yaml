@@ -23,7 +23,6 @@ hardware:
     U7: 2.5
     U8: 2.5
     U9: 2.5
-    F1: 1.6 # MF-MSMF260/16X, most (Bourns); KiCad has no model of the land
 interfaces:
   host:
     address_default: null

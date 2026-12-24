@@ -159,7 +159,7 @@ VFIELD is limited to 2 A in total from J1 and to 1.5 A from the bus.
 
 On 2–3 the bus feeds VFIELD through a resettable fuse and a Schottky diode:
 
-- **F1** (2.6 A hold at 23 °C, 1.85 A at 70 °C) trips on a short at a `VF` terminal,
+- **F1** (Littelfuse MINISMDC260F/16-2, 16 V, 2.6 A hold at room temperature) trips on a short at a `VF` terminal,
   at about 5 A. Remove the short and take the supply off for a minute to reset it.
 - **D17** keeps a supply that is wired to a `VF` terminal by mistake off the Loaf's
   +12 V. It gets hot: about 0.5 W at 1.5 A, which is why the limit is 1.5 A.

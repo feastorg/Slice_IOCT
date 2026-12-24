@@ -163,7 +163,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/mf-msmf.pdf"
+		(property "Datasheet" ""
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -202,7 +202,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "MF-MSMF260/16X-2"
+		(property "MPN" "MINISMDC260F/16-2"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -215,7 +215,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "hand"
+		(property "LCSC" "C16490"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
