@@ -7907,7 +7907,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.pttc.com.tw/files/Products/OCP/PPTC/SMD/file/Data%20Sheet%20for%20SMD1812%20Series%20(Rev.%20R).pdf"
 			(at 46.99 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7918,7 +7918,7 @@
 				)
 			)
 		)
-		(property "Description" "Resettable fuse, 2.6 A hold, 5 A trip, 16 V, 1812: VFIELD from the bus"
+		(property "Description" "Resettable fuse, PTTC (Polytronics), 2.6 A hold, 5 A trip, 16 V, 100 A, 1812: VFIELD from the bus"
 			(at 46.99 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7929,7 +7929,7 @@
 				)
 			)
 		)
-		(property "MPN" "MINISMDC260F/16-2"
+		(property "MPN" "SMD1812P260TF/16"
 			(at 46.99 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7940,7 +7940,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C16490"
+		(property "LCSC" "C438899"
 			(at 46.99 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
