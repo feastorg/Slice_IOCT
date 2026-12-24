@@ -32,6 +32,10 @@ a reversed supply only if that supply floats. If its 0 V is also joined to the
 Loaf's ground, swapped wires short it through this board's ground and the bus
 ground pins, past the P-FET, and only a fuse at the supply sees that current.
 
+J1 is a Phoenix 1990973, and its holes are 1.3 mm. Phoenix asks for 1.2 mm, but at JLC's
+tolerance such a hole can come out at 1.12 mm. Phoenix's sheet gives no pin size. The 3D model
+draws the pin 0.8 mm square, which is 1.13 mm across its corners.
+
 **The four `VF` terminals are outputs. Never connect a supply to them.** A supply
 on J1 is the only field supply this board takes.
 
