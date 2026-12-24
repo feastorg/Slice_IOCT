@@ -14,18 +14,25 @@ off in hardware.
 
 ## Connections
 
-All three terminal blocks sit on the front edge, bottom to top. The pin legend
-for all three is on the top silkscreen along the top edge, and J2 and J3 carry
-a `1` at their pin 1 end.
+All three terminal blocks sit on the front edge, bottom to top. Every position
+of J2 and J3 is marked beside it: the channel number with `+` or `-`, `G` for
+GND, or `VF`. J1 is marked `+24V` and `0V`. The legend along the top edge gives
+the pin numbers. J2 and J3 take 24-20 AWG wire (0.2-0.5 mm²).
 
 | Ref | Label on the board | What it carries |
 | --- | --- | --- |
-| J1 | J1 PWR | pin 1: +24 V field supply in; pin 2: 0 V of the field supply |
+| J1 | `+24V`, `0V` | pin 1, the lower: +24 V field supply in; pin 2, the upper: 0 V of the field supply |
 | J2 | J2 OUT | per output, three terminals: `OUTx-`, `OUTx+`, `VF` (pins 1–3 for OUT1, 4–6 OUT2, 7–9 OUT3, 10–12 OUT4) |
 | J3 | J3 IN | per input, three terminals: `INx+`, `INx-`, `GND` (pins 1–3 for IN1, 4–6 IN2, 7–9 IN3, 10–12 IN4) |
 
-J1 has reverse-polarity protection and a 30 V TVS diode; 30 V is the most it
-takes.
+J1 has a 30 V TVS diode; 30 V is the most it takes. **Fit a 3 A fuse in the
+field supply's + lead, at the supply, and connect its 0 V first.** A P-FET blocks
+a reversed supply only if that supply floats. If its 0 V is also joined to the
+Loaf's ground, swapped wires short it through this board's ground and the bus
+ground pins, past the P-FET, and only a fuse at the supply sees that current.
+
+**Low-voltage circuits only, never mains.** The field side has 0.50 mm to the
+logic side: that is functional isolation, not safety isolation.
 
 ## Nano pin map
 
@@ -58,6 +65,12 @@ takes.
 
 ## Use
 
+**Do not plug USB into a Slice that sits in an unpowered Loaf.** USB feeds the
+Nano's +5V. From there current runs back through the buck (L1, then U1's
+internal switch) onto the +12V bus, at about 4 V by calculation. Every Slice in
+the Loaf shares that bus, so one laptop port may try to power them all. Power
+the Loaf first, or take the Slice out.
+
 Firmware: none yet (`firmware/` holds a placeholder). A sketch must read the
 e-stop (D2 on a Nano) with no internal pull-up, as
 [Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input)
@@ -71,16 +84,32 @@ requires of a G3 board.
   `INx+` against board ground.
 
 An input reads OFF below about 7 V and ON from 11 V; it is rated to 30 V. A
-reversed input does no harm.
+reversed input does no harm. An input draws about 12 mA at 24 V and 16 mA at
+30 V. R19-R22 (3.9k, 5 %) take half of that, so that **a two-wire sensor reads
+OFF**: its leakage of up to 1.5 mA makes at most 6.2 V across them. Use two-wire sensors on a
+24 V supply, not 12 V, because they drop up to 8 V when on.
+
+These figures are calculated, not measured. At 30 V, R3, R5, R7 and R9 take
+0.18 W (0.30 W with the input reversed) and R19-R22 at most 0.24 W;
+all are 0.5 W parts.
 
 ### Outputs (J2)
 
 - **Wet contact:** link `VF` to `OUTx+` (the next terminal) and wire the load
   from `OUTx-` to a `GND` terminal on J3 (pins 3, 6, 9 and 12).
 - **Dry contact:** leave `VF` unconnected and use `OUTx+` / `OUTx-` as a DC
-  switch, `OUTx+` the more positive, up to 30 V.
+  switch, `OUTx+` the more positive, up to 30 V. **Wired the other way round, the
+  output conducts all the time**, through D13-D16, and neither the Nano nor the
+  E-stop can turn it off.
 
-Each output is rated 0.7 A and has a unidirectional TVS diode across it (33 V
+**The outputs have no short-circuit protection.** A short can weld a relay closed,
+and then the E-stop no longer turns that load off. Fit a fuse of at most 0.7 A in
+each load's lead, and do not make these outputs the only way to stop something
+dangerous.
+
+Each output is rated 0.7 A up to 50 °C at the relay, 0.53 A at 70 °C and 0.41 A at
+85 °C (Omron K347, -8.3 mA/°C). Keep filament lamps to 5 W at 24 V: a cold
+filament draws about ten times its running current. Each output has a unidirectional TVS diode across it (33 V
 standoff), which is why the outputs switch DC only. Fit a flyback diode across
 an inductive load anyway.
 

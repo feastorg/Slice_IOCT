@@ -33,11 +33,12 @@ Each checks a change made in r2 ([revision plan](revision-r2.md)).
 | --- | --- | --- |
 | Input threshold | Sweep `IN1+` to `IN1-` from 0 to 30 V; read D9 | Low below ~7 V, high from 11 V; repeat for IN2–IN4 |
 | Reversed input | Apply 24 V with `IN1+` negative | No damage; D9 stays low |
-| Input resistor heat | 30 V on an input for 10 min | R3/R5/R7/R9 warm, not hot (0.19 W in a 0.25 W 1206) |
+| Input resistor heat | 30 V on an input for 10 min, then reversed for 10 min | R3/R5/R7/R9 (0.18 W, 0.30 W reversed) and R19-R22 (0.24 W) warm, not hot; all are 0.5 W |
+| Two-wire sensor leakage | 1.5 mA from a current source into `IN1+` | D9 low; 5.5 to 6.2 V across the input |
 | E-stop interlock | Outputs on, then pull bus pin 6 low | All four relays open; firmware still reads D2 low |
 | E-stop open line | Outputs on, then unplug the bus E-stop (pin 6 floating) | All four relays open; D2 reads low |
 | BENCH link | Off the Loaf, bridge JP6 | ESTOP_OK high; outputs follow A0–A3 |
-| Field supply reversed | Reverse the 24 V supply on J1 | Nothing conducts, no damage; C8 sees no reverse voltage |
+| Field supply reversed | Its 0 V joined to nothing else, not to the Loaf's supply or a laptop. Current limit 100 mA. Reverse the 24 V supply on J1 | Nothing conducts, no damage; C8 sees no reverse voltage |
 | VFIELD source | JP1 on 1–2, then 2–3 | `VF` terminals at the J1 supply, then at the bus 12 V |
 | Wet output | `VF` linked to `OUT1+`, load from `OUT1-` to a J3 `GND` terminal | Load switches with A0 |
 

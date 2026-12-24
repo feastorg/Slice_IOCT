@@ -40,7 +40,7 @@ This Slice is designed to be a rugged digital input and output slice that can in
 | --- | --- | --- | --- | --- |
 | IN1–IN4 | J3 (`INx+`, `INx-`, `GND` per channel) | Input | 12–30 V | Optocoupler; OFF below ~7 V, ON from 11 V. The `GND` terminals also return wet-contact loads |
 | OUT1–OUT4 | J2 (`OUTx-`, `OUTx+`, `VF` per channel) | Output | ≤30 V DC | Photo-MOSFET relay, 0.7 A, TVS across each |
-| +24 V in, 0 V | J1 pins 1–2 | Power in | 24 V (≤30 V) | Reverse-polarity protected, TVS |
+| +24 V in, 0 V | J1 pins 1–2 | Power in | 24 V (≤30 V) | TVS. A P-FET blocks a reversed supply only if its 0 V is not joined to the Loaf's ground: fuse the supply's + lead, 3 A |
 | VFIELD source | JP1 | — | — | 1–2 external 24 V, 2–3 bus 12 V; 2 A total |
 | E-stop | Bus pin 6 | Input | 5 V = run | 1k in, 100k pull-down, buffered by U10 (74LVC1G17) to ESTOP_OK; low turns every output off (Q2). JP6 BENCH (open in a Loaf) pulls it high on the bench |
 
@@ -62,15 +62,11 @@ This Slice is designed to be a rugged digital input and output slice that can in
 
 ### DUMP
 
-- Supported MCU Dev Boards:
-  - Arduino Nano Original (ATMega328P)
-  - Arduino Nano Every (ATMega4809)
-  - STM32 Nucleo-32 series (e.g. L432KC, F303K8)
-  - Other Nano-format boards also supported:
-    - Any MCU board using the standard Arduino Nano pinout and 0.1" dual-row 15x2 header format
-    - Nano ESP32 and ESP32-S2 variants with Nano footprint (e.g. Nano ESP32 by Arduino, or 3rd party clones)
-    - RP2040 Nano-form boards (e.g. Nano RP2040 Connect, Seeed Studio RP2040 Nano)
-    - CH32V203 or CH32V003 Nano-format RISC-V dev boards
+- Supported MCU boards: **5 V boards in the Nano format only.** The inputs drive
+  D6-D9 to 5 V and the status LED needs a 5 V data line, so a 3.3 V board (Nano
+  ESP32, Nano RP2040 Connect, STM32 Nucleo-32) can be damaged.
+  - Arduino Nano (ATmega328P)
+  - Arduino Nano Every (ATmega4809)
 
 ## 🔋 Power Domains
 
