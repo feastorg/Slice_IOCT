@@ -41,7 +41,7 @@ This Slice is designed to be a rugged digital input and output slice that can in
 | IN1–IN4 | J3 (`INx+`, `INx-`, `GND` per channel) | Input | 12–30 V | Optocoupler; OFF below ~7 V, ON from 11 V. The `GND` terminals also return wet-contact loads |
 | OUT1–OUT4 | J2 (`OUTx-`, `OUTx+`, `VF` per channel) | Output | ≤30 V DC | Photo-MOSFET relay, 0.7 A, TVS across each |
 | +24 V in, 0 V | J1 pins 1–2 | Power in | 24 V (≤30 V) | TVS. A P-FET blocks a reversed supply only if its 0 V is not joined to the Loaf's ground: fuse the supply's + lead, 3 A |
-| VFIELD source | JP1 | — | — | 1–2 external 24 V, 2–3 bus 12 V; 2 A total |
+| VFIELD source | JP1 | — | — | 1–2 external 24 V, 2 A total; 2–3 bus 12 V through F1 and D17, 1.5 A total |
 | E-stop | Bus pin 6 | Input | 5 V = run | 1k in, 100k pull-down, buffered by U10 (74LVC1G17) to ESTOP_OK; low turns every output off (Q2). JP6 BENCH (open in a Loaf) pulls it high on the bench |
 
 ## 🪛 MCU Pin Mapping
@@ -71,8 +71,8 @@ This Slice is designed to be a rugged digital input and output slice that can in
 ## 🔋 Power Domains
 
 - Logic: 5 V from the AP63205 buck on the bus 12 V.
-- Field: VFIELD, from the external 24 V on J1 or the bus 12 V (JP1), 2 A
-  total.
+- Field: VFIELD, from the external 24 V on J1 (2 A total) or the bus
+  12 V (1.5 A total, through F1 and D17), chosen with JP1.
 
 ## 🧩 Mechanical
 
