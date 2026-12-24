@@ -2749,172 +2749,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Diode:B340"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "B340"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "Diode_SMD:D_SMC"
-				(at 0 -4.445 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "http://www.jameco.com/Jameco/Products/ProdDS/1538777.pdf"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "40V 3A Schottky Barrier Rectifier Diode, SMC"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode Schottky"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "D*SMC*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "B340_0_1"
-				(polyline
-					(pts
-						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "B340_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Diode:1N4007"
 			(pin_numbers
 				(hide yes)
@@ -3257,6 +3091,298 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "KMLib_Discrete_Semiconductors:PDS1040-13"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 5.842 4.064 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right bottom)
+				)
+			)
+			(property "Value" "PDS1040-13"
+				(at 16.51 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right bottom)
+				)
+			)
+			(property "Footprint" "KMLib_IC_SMD:POWERDI5_DIO"
+				(at 16.764 -101.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right bottom)
+				)
+			)
+			(property "Datasheet" "https://www.diodes.com//assets/Datasheets/PDS1040.pdf"
+				(at 16.764 -201.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right bottom)
+				)
+			)
+			(property "Description" "Diodes Inc PDS1040-13 SMT Schottky Diode, 40V 10A, 3-Pin PowerDI 5"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Height" "1.15"
+				(at 16.764 -401.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right bottom)
+				)
+			)
+			(property "Mouser Part Number" "621-PDS1040-13"
+				(at 16.764 -501.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right bottom)
+				)
+			)
+			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/PDS1040-13?qs=JV7lzlMm3yIIoUGcW9e7Dg%3D%3D"
+				(at 16.764 -601.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right bottom)
+				)
+			)
+			(property "Manufacturer_Name" "Diodes Incorporated"
+				(at 16.764 -701.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right bottom)
+				)
+			)
+			(property "Manufacturer_Part_Number" "PDS1040-13"
+				(at 16.764 -801.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right bottom)
+				)
+			)
+			(symbol "PDS1040-13_1_1"
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 3.81 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.27) (xy 3.81 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 -1.27) (xy 3.81 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 1.27) (xy 6.35 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 1.27) (xy 8.89 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.35 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 8.89 1.27) (xy 8.89 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 8.89 0) (xy 6.35 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 12.7 0) (xy 8.89 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -1.27 1.27 0)
+					(length 5.08)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -1.27 -1.27 0)
+					(length 5.08)
+					(name "A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 13.97 0 180)
+					(length 5.08)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5785,36 +5911,6 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 203.2) (xy 43.18 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f87f8e16-9990-52f5-9086-f64184319b84")
-	)
-	(wire
-		(pts
-			(xy 50.8 203.2) (xy 55.88 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b8e4f641-bc6b-5607-bb09-18e72a7a1e86")
-	)
-	(wire
-		(pts
-			(xy 63.5 203.2) (xy 71.12 203.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0701077d-5a62-5e01-a1a7-7dc5eec28395")
-	)
-	(wire
-		(pts
 			(xy 73.66 203.2) (xy 76.2 203.2)
 		)
 		(stroke
@@ -5885,6 +5981,82 @@
 			(justify left)
 		)
 		(uuid "b1275f56-a447-5024-8db5-51fbdaf6085e")
+	)
+	(wire
+		(pts
+			(xy 33.02 203.2) (xy 36.83 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7714bae8-8a98-5263-9c95-296f84998fcd")
+	)
+	(wire
+		(pts
+			(xy 44.45 203.2) (xy 46.99 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9d79d22-0354-56ec-b631-5835a33df706")
+	)
+	(wire
+		(pts
+			(xy 46.99 201.93) (xy 46.99 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae46110f-4875-5eb7-98ea-9c78aa7730de")
+	)
+	(wire
+		(pts
+			(xy 46.99 203.2) (xy 46.99 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "686ca606-acbe-5b54-a154-e649dff66937")
+	)
+	(wire
+		(pts
+			(xy 46.99 201.93) (xy 48.26 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60d18c35-342a-5f7e-9560-11b4f3a04d5c")
+	)
+	(wire
+		(pts
+			(xy 46.99 204.47) (xy 48.26 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "030a1903-d7d5-522d-bfd7-32a5c28ad96e")
+	)
+	(wire
+		(pts
+			(xy 63.5 203.2) (xy 71.12 203.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7050f9c6-3866-5000-a533-d080cc1f4efb")
+	)
+	(junction
+		(at 46.99 203.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2c083111-e5c2-5318-8d29-4eb4f13e1ce2")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -7867,7 +8039,7 @@
 	)
 	(symbol
 		(lib_id "Device:Polyfuse")
-		(at 46.99 203.2 90)
+		(at 40.64 203.2 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7877,7 +8049,7 @@
 		(dnp no)
 		(uuid "8deeb031-3078-59ae-8405-a8398c768b5e")
 		(property "Reference" "F1"
-			(at 46.99 199.39 90)
+			(at 40.64 199.39 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7887,7 +8059,7 @@
 			)
 		)
 		(property "Value" "2A 16V"
-			(at 46.99 207.01 90)
+			(at 40.64 207.01 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7897,7 +8069,7 @@
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_1812_4532Metric"
-			(at 46.99 203.2 90)
+			(at 40.64 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7908,7 +8080,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.pttc.com.tw/files/Products/OCP/PPTC/SMD/file/Data%20Sheet%20for%20SMD1812%20Series%20(Rev.%20R).pdf"
-			(at 46.99 203.2 90)
+			(at 40.64 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7919,7 +8091,7 @@
 			)
 		)
 		(property "Description" "Resettable fuse, PTTC (Polytronics), 2 A hold, 3.5 A trip, 16 V, 100 A, 1812: VFIELD from the bus"
-			(at 46.99 203.2 90)
+			(at 40.64 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7930,7 +8102,7 @@
 			)
 		)
 		(property "MPN" "SMD1812P200TF/16"
-			(at 46.99 203.2 90)
+			(at 40.64 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7941,7 +8113,7 @@
 			)
 		)
 		(property "LCSC" "C545213"
-			(at 46.99 203.2 90)
+			(at 40.64 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -7967,8 +8139,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Diode:B340")
-		(at 59.69 203.2 180)
+		(lib_id "KMLib_Discrete_Semiconductors:PDS1040-13")
+		(at 49.53 203.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7978,27 +8150,124 @@
 		(dnp no)
 		(uuid "f0b4a388-3aeb-599e-b060-28e64df0752b")
 		(property "Reference" "D17"
-			(at 59.69 199.39 0)
+			(at 55.88 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right bottom)
 			)
 		)
-		(property "Value" "B340A"
-			(at 59.69 207.01 0)
+		(property "Value" "PDS1040-13"
+			(at 58.42 207.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right bottom)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 59.69 203.2 0)
+		(property "Footprint" "KMLib_IC_SMD:POWERDI5_DIO"
+			(at 66.29 304.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com//assets/Datasheets/PDS1040.pdf"
+			(at 66.29 404.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Description" "10 A 40 V Schottky, PowerDI 5: a supply on a VF terminal cannot feed the bus"
+			(at 49.53 203.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Height" "1.15"
+			(at 66.29 604.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Mouser Part Number" "621-PDS1040-13"
+			(at 66.29 704.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/PDS1040-13?qs=JV7lzlMm3yIIoUGcW9e7Dg%3D%3D"
+			(at 66.29 804.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Manufacturer_Name" "Diodes Incorporated"
+			(at 66.29 904.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "Manufacturer_Part_Number" "PDS1040-13"
+			(at 66.29 1004.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right bottom)
+			)
+		)
+		(property "MPN" "PDS1040-13"
+			(at 49.53 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8008,41 +8277,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.diodes.com/part/view/B340A"
-			(at 59.69 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "3 A 40 V Schottky, SMA: a supply on a VF terminal cannot feed the bus"
-			(at 59.69 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "B340A-13-F"
-			(at 59.69 203.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C85098"
-			(at 59.69 203.2 0)
+		(property "LCSC" "C110512"
+			(at 49.53 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8053,10 +8289,13 @@
 			)
 		)
 		(pin "1"
-			(uuid "fd5a130d-c026-518a-9528-b00a9d5db676")
+			(uuid "3ddde75f-77bf-5314-b5de-9664546e8278")
 		)
 		(pin "2"
-			(uuid "a842c833-0e86-56f9-bd01-bfc4c87a0f82")
+			(uuid "51ba63b3-fdee-5443-a25d-f5a236c473d5")
+		)
+		(pin "3"
+			(uuid "bf2e8ac0-7cdc-5e88-b073-022cd6f0316f")
 		)
 		(instances
 			(project "BREAD_Slice"
@@ -9395,7 +9634,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 36.83 203.2 0)
+		(at 33.02 203.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9405,7 +9644,7 @@
 		(dnp no)
 		(uuid "e23c4350-f0bf-4402-8b3b-f0f163daf5df")
 		(property "Reference" "#PWR025"
-			(at 36.83 207.01 0)
+			(at 33.02 207.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9416,7 +9655,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 36.83 199.644 0)
+			(at 33.02 199.644 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9426,7 +9665,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 36.83 203.2 0)
+			(at 33.02 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9437,7 +9676,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 36.83 203.2 0)
+			(at 33.02 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9448,7 +9687,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 36.83 203.2 0)
+			(at 33.02 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

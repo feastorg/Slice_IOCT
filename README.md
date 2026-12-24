@@ -161,11 +161,11 @@ VFIELD is limited to 2 A in total from J1 and to 1.2 A from the bus.
 On 2–3 the bus feeds VFIELD through a resettable fuse and a Schottky diode:
 
 - **F1** (PTTC SMD1812P200TF/16) trips on a short at a `VF` terminal, at about 3.5 A at room temperature and
-  earlier when warm. D17 beside it warms it: I calculate that it trips at 2.0 to 2.3 A in 45 °C air, and still
+  earlier when warm. D17 beside it warms it: I calculate that it trips at 2.3 to 2.5 A in 45 °C air, and still
   holds 1.2 A in 60 °C air. Remove the short and take the supply off for a minute to reset it.
-- **D17** (B340A) keeps a supply that is wired to a `VF` terminal by mistake off the Loaf's +12 V. It is why the
-  limit is 1.2 A: by calculation it reaches 80 to 90 °C there in 45 °C air, and 110 to 140 °C at 2 A. It is
-  rated to 150 °C.
+- **D17** (PDS1040-13) keeps a supply that is wired to a `VF` terminal by mistake off the Loaf's +12 V. By
+  calculation, in 45 °C air, it reaches 63 to 74 °C at 1.2 A, 82 to 103 °C at 2 A, and 109 to 135 °C in a short
+  at 8 A that F1 takes its longest 2 s to break. It is rated to 150 °C.
 - `VF` is then about 11.6 V at 0.7 A in simulation. Taking it from the bus loads the
   backplane's 12 V supply.
 

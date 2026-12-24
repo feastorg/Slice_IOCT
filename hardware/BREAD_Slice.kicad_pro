@@ -575,6 +575,14 @@
       },
       {
         "netclass": "Field",
+        "pattern": "/VF_BUS"
+      },
+      {
+        "netclass": "Field",
+        "pattern": "Net-(D17-A1)"
+      },
+      {
+        "netclass": "Field",
         "pattern": "/+24V"
       },
       {
