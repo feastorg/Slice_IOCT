@@ -32,6 +32,9 @@ a reversed supply only if that supply floats. If its 0 V is also joined to the
 Loaf's ground, swapped wires short it through this board's ground and the bus
 ground pins, past the P-FET, and only a fuse at the supply sees that current.
 
+**The four `VF` terminals are outputs. Never connect a supply to them.** A supply
+on J1 is the only field supply this board takes.
+
 **Low-voltage circuits only, never mains.** The field side has 0.50 mm to the
 logic side: that is functional isolation, not safety isolation.
 
@@ -109,10 +112,13 @@ each load's lead, and do not make these outputs the only way to stop something
 dangerous.
 
 Each output is rated 0.7 A up to 50 °C at the relay, 0.53 A at 70 °C and 0.41 A at
-85 °C (Omron K347, -8.3 mA/°C). Keep filament lamps to 5 W at 24 V: a cold
+85 °C (Omron K347, -8.3 mA/°C). **On the bus (JP1 on 2–3), the four outputs together may draw 1.2 A, not
+4 x 0.7 A.** Keep filament lamps to 5 W at 24 V: a cold
 filament draws about ten times its running current. Each output has a unidirectional TVS diode across it (33 V
-standoff), which is why the outputs switch DC only. Fit a flyback diode across
-an inductive load anyway.
+standoff), which is why the outputs switch DC only. **Fit a flyback diode across
+an inductive load:** without it the TVS takes the coil's energy at every switch-off.
+If the field supply disappears while a coil is on, D18 carries the coil's current,
+so that C8 is not reversed (-0.9 V in simulation, 0.7 A in 0.5 H).
 
 Wet-contact load current returns through J3's `GND` terminals, the board's
 ground pour and the NT2 net tie to J1 pin 2. Each J2/J3 position (Phoenix
@@ -150,8 +156,18 @@ JP1 picks where the `VF` terminals take their supply:
 | 1–2 | the external supply on J1 |
 | 2–3 | the bus +12 V |
 
-VFIELD is limited to 2 A in total. Taking it from the bus loads the backplane's
-12 V supply.
+VFIELD is limited to 2 A in total from J1 and to 1.2 A from the bus.
+
+On 2–3 the bus feeds VFIELD through a resettable fuse and a Schottky diode:
+
+- **F1** (PTTC SMD1812P200TF/16) trips on a short at a `VF` terminal, at about 3.5 A at room temperature and
+  earlier when warm. D17 beside it warms it: I calculate that it trips at 2.3 to 2.5 A in 45 °C air, and still
+  holds 1.2 A in 60 °C air. Remove the short and take the supply off for a minute to reset it.
+- **D17** (PDS1040-13) keeps a supply that is wired to a `VF` terminal by mistake off the Loaf's +12 V. By
+  calculation, in 45 °C air, it reaches 63 to 74 °C at 1.2 A, 82 to 103 °C at 2 A, and 109 to 135 °C in a short
+  at 8 A that F1 takes its longest 2 s to break. It is rated to 150 °C.
+- `VF` is then about 11.6 V at 0.7 A in simulation. Taking it from the bus loads the
+  backplane's 12 V supply.
 
 ### E-stop
 
