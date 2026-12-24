@@ -88,10 +88,27 @@ Wet-contact load current returns through J3's `GND` terminals, the board's
 ground pour and the NT2 net tie to J1 pin 2. Each J2/J3 position (Phoenix
 1990106) is rated 2 A nominal, so one load per `GND` terminal (0.7 A) has
 margin, and even the full 2 A VFIELD limit on one terminal stays within the
-rating; spread the returns over the four terminals anyway. The `GND` pads join
-the pour solidly on both layers, and the narrowest copper on the path is NT2's
-2 mm bridge on B.Cu. IPC-2221 asks for about 0.8 mm of 1 oz outer copper for
-2 A at a 10 °C rise.
+rating; spread the returns over the four terminals anyway.
+
+The return copper is rated for the full 2 A on 1 oz, calculated and not
+measured:
+
+- **Heating:** the narrowest copper is 2.0 mm on B.Cu, from NT2 to J1 pin 2,
+  a rise of about 2 °C at 2 A (IPC-2221). No via carries the current: the
+  `GND` pads of J3 and pin 2 of J1 join the copper on both layers.
+- **Voltage drop:** 11.5 mV from a J3 `GND` terminal to J1 pin 2 at 2 A. The
+  board's ground sits about 10 mV above the field supply's 0 V, and less than
+  1 mV separates the Nano's ground from the bus socket's side of NT1.
+- **With JP1 on the bus +12 V,** the return goes through NT1 to J4 instead: 16
+  mV at 2 A, so the Nano's ground sits up to 14 mV above the backplane's. Its
+  narrowest copper is 1.5 mm, a rise of about 3 °C.
+- **If the field supply's 0 V is also tied to the bus ground** somewhere else,
+  the return splits between J1 and the backplane. Leave them separate to keep
+  load current off the backplane.
+
+These shifts do not reach the inputs, which read through optocouplers that
+switch at 7 to 11 V, and are far below the 1.5 V low threshold of the 5 V I2C
+bus.
 
 ### VFIELD (JP1)
 
