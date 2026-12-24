@@ -5875,7 +5875,7 @@
 		)
 		(uuid "51515fea-66fa-5c83-823c-10013b817094")
 	)
-	(text "F1 and D17: VF from the bus, 1.5 A at most. A short at VF trips F1, and a\nsupply on VF cannot feed the bus. D18 carries the current of an inductive\nload when its supply disappears: without it C8 is reversed."
+	(text "F1 and D17: VF from the bus, 1.2 A at most. A short at VF trips F1, and a\nsupply on VF cannot feed the bus. D18 carries the current of an inductive\nload when its supply disappears: without it C8 is reversed."
 		(exclude_from_sim no)
 		(at 96.52 203.2 0)
 		(effects
@@ -6172,7 +6172,7 @@
 				)
 			)
 		)
-		(property "Description" "1x3 header + shunt: pins 1-2 external +24V, 2 A max; pins 2-3 bus +12V, 1.5 A max"
+		(property "Description" "1x3 header + shunt: pins 1-2 external +24V, 2 A max; pins 2-3 bus +12V, 1.2 A max"
 			(at 59.69 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -7886,7 +7886,7 @@
 				)
 			)
 		)
-		(property "Value" "2.6A 16V"
+		(property "Value" "2A 16V"
 			(at 46.99 207.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7918,7 +7918,7 @@
 				)
 			)
 		)
-		(property "Description" "Resettable fuse, PTTC (Polytronics), 2.6 A hold, 5 A trip, 16 V, 100 A, 1812: VFIELD from the bus"
+		(property "Description" "Resettable fuse, PTTC (Polytronics), 2 A hold, 3.5 A trip, 16 V, 100 A, 1812: VFIELD from the bus"
 			(at 46.99 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7929,7 +7929,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMD1812P260TF/16"
+		(property "MPN" "SMD1812P200TF/16"
 			(at 46.99 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7940,7 +7940,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C438899"
+		(property "LCSC" "C545213"
 			(at 46.99 203.2 90)
 			(show_name no)
 			(do_not_autoplace no)

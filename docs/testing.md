@@ -41,6 +41,7 @@ Each checks a change made in r2 ([revision plan](revision-r2.md)).
 | Field supply reversed | Its 0 V joined to nothing else, not to the Loaf's supply or a laptop. Current limit 100 mA. Reverse the 24 V supply on J1 | Nothing conducts, no damage; C8 sees no reverse voltage |
 | VFIELD source | JP1 on 1–2, then 2–3 | `VF` terminals at the J1 supply, then at about 11.7 V |
 | Short on VF from the bus | JP1 on 2–3, bus supply limited to 6 A, short `VF` to `GND` | F1 trips within seconds and resets after a minute without supply |
+| Bus feed at its limit | JP1 on 2–3, 1.2 A from `VF`, closed case, until it settles; then 2.5 A | D17 under 100 °C at 1.2 A; F1 trips at 2.5 A before D17 passes 150 °C |
 | Supply on VF by mistake | JP1 on 2–3, bus unpowered, 24 V limited to 100 mA on `VF` | The bus +12 V stays under 0.5 V |
 | Field supply lost under a coil | Relay coil without a diode on OUT1, on; pull J1's + lead; scope `VF` | Never below -1.5 V |
 | Wet output | `VF` linked to `OUT1+`, load from `OUT1-` to a J3 `GND` terminal | Load switches with A0 |

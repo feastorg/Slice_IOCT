@@ -112,7 +112,8 @@ each load's lead, and do not make these outputs the only way to stop something
 dangerous.
 
 Each output is rated 0.7 A up to 50 °C at the relay, 0.53 A at 70 °C and 0.41 A at
-85 °C (Omron K347, -8.3 mA/°C). Keep filament lamps to 5 W at 24 V: a cold
+85 °C (Omron K347, -8.3 mA/°C). **On the bus (JP1 on 2–3), the four outputs together may draw 1.2 A, not
+4 x 0.7 A.** Keep filament lamps to 5 W at 24 V: a cold
 filament draws about ten times its running current. Each output has a unidirectional TVS diode across it (33 V
 standoff), which is why the outputs switch DC only. **Fit a flyback diode across
 an inductive load:** without it the TVS takes the coil's energy at every switch-off.
@@ -155,14 +156,16 @@ JP1 picks where the `VF` terminals take their supply:
 | 1–2 | the external supply on J1 |
 | 2–3 | the bus +12 V |
 
-VFIELD is limited to 2 A in total from J1 and to 1.5 A from the bus.
+VFIELD is limited to 2 A in total from J1 and to 1.2 A from the bus.
 
 On 2–3 the bus feeds VFIELD through a resettable fuse and a Schottky diode:
 
-- **F1** (PTTC SMD1812P260TF/16: 2.6 A hold at 23 °C, 1.85 A at 70 °C) trips on a short at a `VF` terminal,
-  at about 5 A. Remove the short and take the supply off for a minute to reset it.
-- **D17** keeps a supply that is wired to a `VF` terminal by mistake off the Loaf's
-  +12 V. It gets hot: about 0.5 W at 1.5 A, which is why the limit is 1.5 A.
+- **F1** (PTTC SMD1812P200TF/16) trips on a short at a `VF` terminal, at about 3.5 A at room temperature and
+  earlier when warm. D17 beside it warms it: I calculate that it trips at 2.0 to 2.3 A in 45 °C air, and still
+  holds 1.2 A in 60 °C air. Remove the short and take the supply off for a minute to reset it.
+- **D17** (B340A) keeps a supply that is wired to a `VF` terminal by mistake off the Loaf's +12 V. It is why the
+  limit is 1.2 A: by calculation it reaches 80 to 90 °C there in 45 °C air, and 110 to 140 °C at 2 A. It is
+  rated to 150 °C.
 - `VF` is then about 11.6 V at 0.7 A in simulation. Taking it from the bus loads the
   backplane's 12 V supply.
 
