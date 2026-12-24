@@ -26,7 +26,8 @@ the pin numbers. J2 and J3 take 24-20 AWG wire (0.2-0.5 mm²).
 | J3 | J3 IN | per input, three terminals: `INx+`, `INx-`, `GND` (pins 1–3 for IN1, 4–6 IN2, 7–9 IN3, 10–12 IN4) |
 
 J1 has a 30 V TVS diode; 30 V is the most it takes. **Fit a 3 A fuse in the
-field supply's + lead, at the supply, and connect its 0 V first.** A P-FET blocks
+field supply's + lead, at the supply, and check the polarity. Connect its 0 V
+first and remove it last,** with the supply off. A P-FET blocks
 a reversed supply only if that supply floats. If its 0 V is also joined to the
 Loaf's ground, swapped wires short it through this board's ground and the bus
 ground pins, past the P-FET, and only a fuse at the supply sees that current.
