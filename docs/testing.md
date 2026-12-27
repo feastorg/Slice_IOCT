@@ -57,7 +57,8 @@ repeat it before you go on. Values marked "calculated" are mine.
 
 1. **Look.** Lay the board on something that does not conduct, with the Nano out of its socket and no shunt
    on JP1. JP6, "OPEN IN LOAF", is open and stays open. U6 to U9: pin 1 at its mark. C8's black stripe is
-   toward J1. D1 shines out over the nearest board edge, its pin 1 at the end nearer the bus socket.
+   toward J1. D13 to D16 work either way round: the mark at one end means nothing. D1 shines out over the
+   nearest board edge, its pin 1 at the end nearer the bus socket.
 2. **Measure,** meter on ohms. A climbing reading can take a minute.
 
    | Red lead | Black lead | Good | If not |
@@ -69,7 +70,7 @@ repeat it before you go on. Values marked "calculated" are mine.
    | U1 pin 1 (back, at `*`), on the pin itself | +5V | under 1 Ω | solder it: without it +5V can rise far above 5 V |
    | J1 `+24V` | J1 `0V` | climbs above 10 kΩ | near 0: D4, C8, C9 or Q1 |
    | J2 `VF` | GND | above 10 kΩ | D18 is turned round and shorts the field supply |
-   | J2, each `+` | the `-` of the same number | above 1 MΩ | its D13 to D16 is turned round, or its relay is wrong |
+   | J2, each `+`, meter on diode test, then again with the leads swapped | the `-` of the same number | open both ways | near 0: its TVS (D13 to D16) or its relay is shorted. 0.4 to 0.9 V one way: a one-way SMF33A |
    | J3, each `+` | the `-` of the same number | 3.7 to 4.1 kΩ | open: R19 to R22. Less: that input's zener |
    | J3, each `-` | GND | open | not isolated: look for solder at U2 to U5 |
 
@@ -174,11 +175,17 @@ On the bench again, everything off.
     V, before you connect it.** All in series: its plus to J2 `1+`, `1-` to `2+`, `2-` to `3+`, `3-` to
     `4+`, `4-` to its minus. The 12 V, USB and the stop lead as in step 11. All four off: 0 A. Then `x` and
     three of the four, `2` `3` `4`: 0 A. The missing one, `1`: 0.7 A. The same with `2`, with `3` and with
-    `4` as the missing one. If the current flows with one missing, that pair is connected the wrong way round
-    and conducts all the time. Each pair, `+` to `-`, reads 0.21 V or less at the start (0.3 Ω, Omron's
-    limit). One reads far more: solder that relay again.
-    - 30 minutes. **Second supply off at 85 °C on U6 to U9,** my own limit. Send `x` before you switch it on
-      again. Write the temperature down: over 50 °C at the relay, Omron allows less than 0.7 A.
+    `4` as the missing one. If the current flows with one missing, that output does not switch off: its relay
+    or its TVS (D13 to D16) is shorted, or the TVS is a one-way SMF33A put in backwards. Each pair, `+` to
+    `-`, reads 0.21 V or less at the start (0.3 Ω, Omron's limit). One reads far more: solder that relay
+    again.
+    - **The other way round.** Send `x`, second supply off, swap its two wires at `1+` and `4-`, on again.
+      The four runs with one missing give the same, 0 A and then 0.7 A. If the current flows with one
+      missing only this way round, its TVS is a one-way SMF33A: a load wired in reverse would run all the
+      time. Change it.
+    - 30 minutes, either way round. **Second supply off at 85 °C on U6 to U9,** my own limit. Send `x`
+      before you switch it on again. Write the temperature down: over 50 °C at the relay, Omron allows less
+      than 0.7 A.
     - Then switch off, let it cool, and take the wires off.
 15. **`VF` from the bus at its limit.** 12 V supply: plus to J4 pins 2 **and** 9, minus to pins 1, 5 **and**
     10, limit 2 A, polarity checked again. Shunt on "VF" and "12V". The 10 Ω from `VF` to `G`. Switch on:

@@ -3956,7 +3956,7 @@
 				)
 			)
 		)
-		(property "Value" "SMF33A"
+		(property "Value" "SMF33CA"
 			(at 0 2 180)
 			(layer "F.Fab")
 			(uuid "237704c9-2a73-4927-afc8-1e156caf0e8f")
@@ -3980,7 +3980,7 @@
 				)
 			)
 		)
-		(property "Description" "Unidirectional TVS, 33 V standoff, across the relay output"
+		(property "Description" "Bidirectional TVS, 33 V standoff, across the relay output"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3993,7 +3993,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMF33A_R1_00001"
+		(property "MPN" "SMF33CA"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4006,7 +4006,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C268698"
+		(property "LCSC" "C523841"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7416,7 +7416,7 @@
 				)
 			)
 		)
-		(property "Value" "SMF33A"
+		(property "Value" "SMF33CA"
 			(at 0 2 180)
 			(layer "F.Fab")
 			(uuid "3e4362ba-3d69-434e-a493-d094e078f3d9")
@@ -7440,7 +7440,7 @@
 				)
 			)
 		)
-		(property "Description" "Unidirectional TVS, 33 V standoff, across the relay output"
+		(property "Description" "Bidirectional TVS, 33 V standoff, across the relay output"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7453,7 +7453,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMF33A_R1_00001"
+		(property "MPN" "SMF33CA"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7466,7 +7466,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C268698"
+		(property "LCSC" "C523841"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14585,7 +14585,7 @@
 				)
 			)
 		)
-		(property "Value" "SMF33A"
+		(property "Value" "SMF33CA"
 			(at 0 2 180)
 			(layer "F.Fab")
 			(uuid "66caccc5-80f9-443f-ac01-8f59af911a0c")
@@ -14609,7 +14609,7 @@
 				)
 			)
 		)
-		(property "Description" "Unidirectional TVS, 33 V standoff, across the relay output"
+		(property "Description" "Bidirectional TVS, 33 V standoff, across the relay output"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14622,7 +14622,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMF33A_R1_00001"
+		(property "MPN" "SMF33CA"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14635,7 +14635,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C268698"
+		(property "LCSC" "C523841"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16023,7 +16023,7 @@
 				)
 			)
 		)
-		(property "Value" "SMF33A"
+		(property "Value" "SMF33CA"
 			(at 0 2 180)
 			(layer "F.Fab")
 			(uuid "840a575c-c5eb-4291-a3af-9ca1a0046c40")
@@ -16047,7 +16047,7 @@
 				)
 			)
 		)
-		(property "Description" "Unidirectional TVS, 33 V standoff, across the relay output"
+		(property "Description" "Bidirectional TVS, 33 V standoff, across the relay output"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16060,7 +16060,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMF33A_R1_00001"
+		(property "MPN" "SMF33CA"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16073,7 +16073,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C268698"
+		(property "LCSC" "C523841"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")

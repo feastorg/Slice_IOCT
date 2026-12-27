@@ -116,9 +116,18 @@ all are 0.5 W parts.
 - **Wet contact:** link `VF` to `OUTx+` (the next terminal) and wire the load
   from `OUTx-` to a `GND` terminal on J3 (pins 3, 6, 9 and 12).
 - **Dry contact:** leave `VF` unconnected and use `OUTx+` / `OUTx-` as a DC
-  switch, `OUTx+` the more positive, up to 30 V. **Wired the other way round, the
-  output conducts all the time**, through D13-D16, and neither the Nano nor the
-  E-stop can turn it off.
+  switch, up to 30 V.
+
+**Either way round works,** wet or dry: with `VF` on `OUTx-` and the load on `OUTx+`,
+or with the more positive wire of a dry contact on `OUTx-`, the output still
+switches, and the E-stop still opens it. The relay and D13-D16 block in both
+directions. This is from the data sheets, not measured.
+
+**This is about the output's two terminals, not about the load.** A load with a
+polarity, such as a valve with a built-in diode, still needs its positive end on the
+more positive side. Turned round, its diode shorts the field supply as soon as the
+output switches on. Only the fuse in the load's lead can then save the relay, and a
+welded relay ignores the E-stop.
 
 **The outputs have no short-circuit protection.** A short can weld a relay closed,
 and then the E-stop no longer turns that load off. Fit a fuse of at most 0.7 A in
@@ -128,9 +137,10 @@ dangerous.
 Each output is rated 0.7 A up to 50 °C at the relay, 0.53 A at 70 °C and 0.41 A at
 85 °C (Omron K347, -8.3 mA/°C). **On the bus (JP1 on 2–3), the four outputs together may draw 1.2 A, not
 4 x 0.7 A.** Keep filament lamps to 5 W at 24 V: a cold
-filament draws about ten times its running current. Each output has a unidirectional TVS diode across it (33 V
-standoff), which is why the outputs switch DC only. **Fit a flyback diode across
-an inductive load:** without it the TVS takes the coil's energy at every switch-off.
+filament draws about ten times its running current. Each output has a bidirectional TVS diode across it (33 V
+standoff). Switch DC only: 24 V AC peaks at 34 V. **Fit a flyback diode across
+an inductive load,** its band at the load's positive end: without it the TVS takes
+the coil's energy at every switch-off.
 If the field supply disappears while a coil is on, D18 carries the coil's current,
 so that C8 is not reversed (-0.9 V in simulation, 0.7 A in 0.5 H).
 

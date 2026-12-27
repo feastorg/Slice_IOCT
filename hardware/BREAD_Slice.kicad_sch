@@ -4191,7 +4191,7 @@
 		)
 		(uuid "b1ecd580-74d0-4022-bc16-fab8496cda64")
 	)
-	(text "Wet contact: link VFIELD to OUTx+ (the next terminal)\nand wire the load from OUTx- to a GND terminal on J3\n(J3 pins 3, 6, 9 and 12).\n\nDry contact: leave VFIELD open and use OUTx+ / OUTx-\nas a DC switch, OUTx+ the more positive.\n\nThe e-stop line low turns every output off (Q2)."
+	(text "Wet contact: link VFIELD to OUTx+ (the next terminal)\nand wire the load from OUTx- to a GND terminal on J3\n(J3 pins 3, 6, 9 and 12).\n\nDry contact: leave VFIELD open and use OUTx+ / OUTx-\nas a DC switch, either way round.\n\nThe e-stop line low turns every output off (Q2)."
 		(exclude_from_sim no)
 		(at 175.768 36.068 0)
 		(effects

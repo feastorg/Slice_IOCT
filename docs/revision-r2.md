@@ -66,8 +66,12 @@ max at 4.5 V) drops 0.06 V at the 11.6 mA of four relays.
 
 ### Outputs (×4)
 
-- An SMF33A TVS across each relay (cathode on OUTx+): 33 V standoff, above
-  the 30 V maximum VFIELD; 53.3 V clamp, below the relay's 60 V.
+- An SMF33CA TVS across each relay, bidirectional, so that a load wired in reverse
+  can still be switched off: 33 V standoff, above the 30 V maximum VFIELD; 53.3 V
+  clamp at 3.8 A, below the relay's 60 V, which Omron rates for AC peak and DC.
+- Omron recommends 48 V at most for normal use and gives no avalanche rating. A
+  spike can pass 48 V for as long as the TVS clamps it, in either direction. I have
+  not measured it.
 - Nets renamed so OUTx+ is DC+ (pin 4) and OUTx− is DC− (pin 3) on every
   channel. Wet contact: link VFIELD to OUTx+ (the next terminal), and wire the
   load between OUTx− and GND.
@@ -120,7 +124,7 @@ template's own review (feastorg/Slice_TEMP_NANO_S2L-r2#2):
 | --- | --- | --- |
 | 2N7002 | VDS 60 V, VGS ±30 V, VGS(th) 2.5 V max, RDS(on) 5.3 Ω max at 4.5 V | Nexperia, Rev. 7 |
 | 1N4148WS | VRRM 100 V (Vishay; onsemi 75 V), IF 150 mA | Vishay 85751 Rev. 2.3 |
-| SMF33A | VWM 33 V, VBR 36.7 V min, VC 53.3 V at 3.8 A, 200 W | Littelfuse SMF, rev. 11/02/23 |
+| SMF33CA | VWM 33 V, VBR 36.7 to 40.6 V, VC 53.3 V at 3.8 A, 200 W | MCC SMF5.0(C)A series, Rev. 4-1, 07/29/2024. The part fitted is MDD's (C523841); I have not read its own sheet; JLC's page for it gives 33 V, 40.6 V, 53.3 V at 3.8 A and 200 W |
 | SMAJ30CA | VWM 30 V, VBR 33.3 V min, VC 48.4 V at 8.3 A | Vishay SMAJ |
 | DMP6023LE | −60 V, ±20 V gate, 28 mΩ at −10 V, SOT-223 G-D-S | Diodes Inc. |
 | MM3Z6V8 | 6.4–7.2 V | onsemi MM3Z series |
