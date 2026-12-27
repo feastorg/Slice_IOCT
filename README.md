@@ -74,9 +74,16 @@ logic side: that is functional isolation, not safety isolation.
 ## Use
 
 The 5 V buck starts at about 7.6 V on the bus (8.1 V at most) and stops at about 6.7 V (7.4 V at
-most), so it stays off while only USB feeds the Slice. USB still puts about 4 V on the bus of an
-unpowered Loaf: do not plug USB into a Slice there. Unplug it before you switch the Loaf off: other
-Slices may lack this protection.
+most), so it stays off while only USB feeds the Slice. D19 keeps USB off the 12 V: on USB alone
+this Slice puts no more than the diode's leakage on the bus, under 0.5 V across 1 kΩ. Unplug USB
+before you switch the Loaf off all the same: other Slices may lack this diode, and then put about
+4 V there.
+
+**If the 12 V fails while USB is in, the Nano goes on, and so do the outputs it holds on, as long as the
+stop line is fed.** A load on J1's supply or on a dry contact then stays on. If the controller that feeds
+the line goes off too, the outputs go off, and can come back by themselves with it. A load on `VF` from
+the bus goes off, and comes on again by itself when the 12 V returns. Press the stop, or take USB out,
+before you switch the 12 V on again.
 
 Firmware: none yet (`firmware/` holds a placeholder). A sketch must read the
 e-stop (D2 on a Nano) with no internal pull-up, as

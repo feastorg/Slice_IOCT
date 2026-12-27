@@ -70,7 +70,9 @@ This Slice is designed to be a rugged digital input and output slice that can in
 
 ## 🔋 Power Domains
 
-- Logic: 5 V from the AP63205 buck on the bus 12 V.
+- Logic: 5 V from the AP63205 buck on the bus 12 V, through D19 (B340A). D19 keeps the Nano's USB
+  power off the bus. The divider that switches the buck on and off (R23, R24) sits on the bus side of
+  it, so the voltages at which it starts and stops do not depend on the diode.
 - Field: VFIELD, from the external 24 V on J1 (2 A total) or the bus
   12 V (1.2 A total, through F1 and D17), chosen with JP1.
 
