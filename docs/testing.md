@@ -8,11 +8,26 @@ description: "First power-up and first checks for the industrial digital I/O sli
 The board is not built, so nothing has been measured. If a step fails, switch off, do what it says, and
 repeat it before you go on. Values marked "calculated" are mine.
 
-- **Sketch:** there is no firmware yet. Steps 1 to 10 need none. Steps 11 to 14 need a short test sketch:
-  first A0 to A3 to outputs, LOW; D2 and D6 to D9 plain inputs, **no pull-ups**; the characters `1` to `4`
-  on serial switch A0 to A3 on and off; when D2 is LOW, all four go LOW and stay LOW until the next
-  character; each second it prints D2 and D6 to D9; the LED on D5 is red while D2 is LOW, else green. It
-  leaves D3 and D4 alone: they are INT and SYNC.
+- **Sketch:** steps 1 to 8 need none. From step 9 on use the one in [`firmware/`](../firmware/). It has not
+  run on a board yet. From the repo's root, `pio run -d firmware -t upload` builds it and loads it. Then
+  `pio device monitor -d firmware` shows what it prints, at 115200 baud, and sends each character you type.
+  Opening the monitor usually resets the Nano: all four outputs are then off.
+  - Every second, and after each character, it prints one line. OUT1-4 are the pins A0 to A3:
+
+    ```text
+    D2=1 D6=0 D7=0 D8=0 D9=0 OUT1-4=1 0 0 0
+    ```
+
+    D9 is input 1, D6 is input 4. At the end it adds `STOP` in a stop. On the desk, with the Nano alone,
+    D2 and D6 to D9 are open, so any values are right for them: only the line has to come. In the board, on
+    USB alone and with nothing connected, it shows 0 everywhere, and `STOP`.
+  - `1` to `4` switch output 1 to 4 on, and a second time does nothing. `x` switches all four off, at any
+    time. It is the only character that switches off.
+  - The LED is blue for the first second, then red while D2 is LOW, else green. Without the stop lead red is
+    right.
+  - A stop, however short, sets A0 to A3 LOW. They stay LOW until a new `1` to `4`: what you typed before the
+    stop was over does not count.
+  - It leaves D3 and D4 alone: they are INT and SYNC.
 - **You need** a 5 V Nano, and two 1 × 15 sockets for it, soldered in its place; a 12 V bench supply and a
   **second bench supply** that can be set from 3 V to 24 V, both with a current limit and an output switch;
   a meter; an oscilloscope; a 2.54 mm shunt for JP1; short wires for J2, J3 and the Nano's socket; 220 Ω, 5
@@ -23,9 +38,11 @@ repeat it before you go on. Values marked "calculated" are mine.
   protection: the limit of the second supply does that job here. The resistors get hot enough to burn.
   **Never put mains on J1, J2 or J3.**
 - **Releasing the stop can switch a load on.** The hardware does not remember a stop: every output that the
-  Nano still asks for comes back at once. Only a sketch can hold it off, and none exists yet. Keep clear of
-  the load when you release the stop. With USB in, a load on `VF` from the bus also comes on again by itself
-  when the 12 V returns.
+  Nano still asks for comes back at once. Only a sketch can hold it off. Keep clear of the load when you
+  release the stop.
+- **A supply that returns can switch a load on too.** No pin of the Nano sees the 12 V or the supply on J1.
+  With USB in, an output that is on stays on without them, and its load comes on again by itself when they
+  return. Send `x` before you switch either of them on again.
 - **"Switch off"** means: the second supply, then USB out, then the 12 V. Wait until +5V and `VF` read under
   1 V. **The e-stop does not take the voltage off `VF`. Only the supply's switch does.**
 - **If something smokes or gets hot: both supplies off at their output switches (in the Loaf, its supply
@@ -112,8 +129,9 @@ D6 to D9 are the 9th to 12th (inputs 4, 3, 2, 1). J2's side: 5V is the 4th, A3 t
 
 ## USB and 12 V together
 
-9. Put the Nano in, its USB socket over the word "USB", all wires out of the socket first. Load the test
-   sketch over USB, the 12 V off: +5V reads 4.3 to 5.0 V. Less: USB out, back to step 2.
+9. Put the Nano in, its USB socket over the word "USB", all wires out of the socket first. Load the sketch
+   over USB, the 12 V off: +5V reads 4.3 to 5.0 V, and the LED is red, as the stop line is open. Less: USB
+   out, back to step 2.
    - **USB must not reach the 12 V.** USB out. JP1 has no shunt, J1 to J3 are empty, the second supply is
      off. Take the 12 V supply's two wires off **at the supply**; their other ends stay in J4. Put the stop
      lead's 1 kΩ, closed, between the two free ends. USB in, at room temperature: under 0.5 V across the
@@ -131,15 +149,15 @@ D6 to D9 are the 9th to 12th (inputs 4, 3, 2, 1). J2's side: 5V is the 4th, A3 t
 
 From here on: 12 V on first, then USB, then the second supply.
 
-11. J1 to J3 empty, no stop lead: D2 prints LOW and the LED is red. Switch off, and put the stop lead,
-    closed, from +5V to J4 pin 6, touching no other pin. Take +5V from the Nano's 6-pin ICSP header with a
-    socket wire, not a clip: VCC, the pin that reads under 1 Ω to R18, the end nearer D1's edge, with
-    everything off. Switch on: D2 HIGH, LED green.
-    - LED dark: check D1. D2 always LOW: check R16.
+11. J1 to J3 empty, no stop lead: it prints D2=0 and `STOP`, and the LED is red. Switch off, and put the
+    stop lead, closed, from +5V to J4 pin 6, touching no other pin. Take +5V from the Nano's 6-pin ICSP
+    header with a socket wire, not a clip: VCC, the pin that reads under 1 Ω to R18, the end nearer D1's
+    edge, with everything off. Switch on: D2=1, no `STOP`, LED green. D6 to D9 are 0.
+    - LED dark: check D1. D2 always 0: check R16.
 12. Switch off, and set up output 1 with J1, the shunt and the 220 Ω as in step 6. Switch on: 0 V on the
     resistor. Send `1`: 11.5 to 12.5 V. Open the stop lead: 0 V, LED red. Close it: green, and **the
     resistor stays at 0 V** until the next `1`. If it comes back by itself, correct the sketch before you go
-    on.
+    on. Then `x`: 0 V again.
     - `1` again, then press the Nano's reset button: 0 V, and it stays there. If not: do not use the sketch.
 13. **In the Loaf,** no other Slice in it. Switch off, and take the 12 V supply's wires and the stop lead
     off. J1 and the 220 Ω stay. JP6 is open. Seat the Slice with the Loaf off and its stop pressed. Loaf on,
@@ -154,12 +172,13 @@ On the bench again, everything off.
 
 14. **Four outputs at 0.7 A.** J1 empty, no shunt. **Turn the second supply's limit down to 0.7 A, and set 3
     V, before you connect it.** All in series: its plus to J2 `1+`, `1-` to `2+`, `2-` to `3+`, `3-` to
-    `4+`, `4-` to its minus. The 12 V, USB and the stop lead as in step 11. All four OFF: 0 A. `1` to `4`
-    on: 0.7 A. Then switch off one at a time, and on again: 0 A each time. If the current goes on, that pair
-    is connected the wrong way round and conducts all the time. Each pair, `+` to `-`, reads 0.21 V or less
-    at the start (0.3 Ω, Omron's limit). One reads far more: solder that relay again.
-    - 30 minutes. **Second supply off at 85 °C on U6 to U9,** my own limit. Write the temperature down: over
-      50 °C at the relay, Omron allows less than 0.7 A.
+    `4+`, `4-` to its minus. The 12 V, USB and the stop lead as in step 11. All four off: 0 A. Then `x` and
+    three of the four, `2` `3` `4`: 0 A. The missing one, `1`: 0.7 A. The same with `2`, with `3` and with
+    `4` as the missing one. If the current flows with one missing, that pair is connected the wrong way round
+    and conducts all the time. Each pair, `+` to `-`, reads 0.21 V or less at the start (0.3 Ω, Omron's
+    limit). One reads far more: solder that relay again.
+    - 30 minutes. **Second supply off at 85 °C on U6 to U9,** my own limit. Send `x` before you switch it on
+      again. Write the temperature down: over 50 °C at the relay, Omron allows less than 0.7 A.
     - Then switch off, let it cool, and take the wires off.
 15. **`VF` from the bus at its limit.** 12 V supply: plus to J4 pins 2 **and** 9, minus to pins 1, 5 **and**
     10, limit 2 A, polarity checked again. Shunt on "VF" and "12V". The 10 Ω from `VF` to `G`. Switch on:
