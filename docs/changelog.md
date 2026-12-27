@@ -7,7 +7,10 @@ Follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/). Use semantic v
 
 ## [Unreleased]
 
-- Write here...
+### Added
+
+- D19 (B340A) in front of the 5 V buck. Before, USB put about 4 V on the 12 V bus when the 12 V was
+  off, and with JP1 on 2-3 a 12 V relay or valve on an output could stay held.
 
 ## [v0.0.0] – 2025-XX-YY
 

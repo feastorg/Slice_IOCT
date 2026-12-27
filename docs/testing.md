@@ -24,7 +24,8 @@ repeat it before you go on. Values marked "calculated" are mine.
   **Never put mains on J1, J2 or J3.**
 - **Releasing the stop can switch a load on.** The hardware does not remember a stop: every output that the
   Nano still asks for comes back at once. Only a sketch can hold it off, and none exists yet. Keep clear of
-  the load when you release the stop.
+  the load when you release the stop. With USB in, a load on `VF` from the bus also comes on again by itself
+  when the 12 V returns.
 - **"Switch off"** means: the second supply, then USB out, then the 12 V. Wait until +5V and `VF` read under
   1 V. **The e-stop does not take the voltage off `VF`. Only the supply's switch does.**
 - **If something smokes or gets hot: both supplies off at their output switches (in the Loaf, its supply
@@ -44,7 +45,9 @@ repeat it before you go on. Values marked "calculated" are mine.
 
    | Red lead | Black lead | Good | If not |
    | --- | --- | --- | --- |
-   | J4 pin 2 (12V) | GND | climbs above 10 kΩ | near 0: a short near U1, C1 or F1 |
+   | J4 pin 2 (12V) | GND | climbs above 10 kΩ | near 0: a short near J4 or F1. Under 10 kΩ, but not near 0: a short behind D19, see the next row |
+   | D19 (back), the end with the band | GND | climbs above 10 kΩ | near 0: a short at C1 or U1 |
+   | D19, meter on diode test: the end without the band | the end with the band | 0.1 to 0.4 V | swapped leads must not read the same: D19 is shorted or bridged |
    | +5V (Nano socket, 5V) | GND | climbs above 1 kΩ | near 0: a short near U1, L1 or D1 |
    | U1 pin 1 (back, at `*`), on the pin itself | +5V | under 1 Ω | solder it: without it +5V can rise far above 5 V |
    | J1 `+24V` | J1 `0V` | climbs above 10 kΩ | near 0: D4, C8, C9 or Q1 |
@@ -63,7 +66,7 @@ plus, is the bus clock: 12 V must not touch it. Use the output switch, not a liv
    4.9 to 5.1 V. The supply shows under 10 mA (calculated). Lower it: +5V goes at 6.1 to 7.4 V.
    - +5V above 5.3 V: the 12 V off at once, then check U1's pin 1. From 5.1 to 5.3 V: write it down and go
      on.
-   - Supply at its limit: back to step 2. +5V missing or late: check R23, R24, U1 and L1.
+   - Supply at its limit: back to step 2. +5V missing or late: check D19, R23, R24, U1 and L1.
 
 ## Functions, without the Nano
 
@@ -111,6 +114,13 @@ D6 to D9 are the 9th to 12th (inputs 4, 3, 2, 1). J2's side: 5V is the 4th, A3 t
 
 9. Put the Nano in, its USB socket over the word "USB", all wires out of the socket first. Load the test
    sketch over USB, the 12 V off: +5V reads 4.3 to 5.0 V. Less: USB out, back to step 2.
+   - **USB must not reach the 12 V.** USB out. JP1 has no shunt, J1 to J3 are empty, the second supply is
+     off. Take the 12 V supply's two wires off **at the supply**; their other ends stay in J4. Put the stop
+     lead's 1 kΩ, closed, between the two free ends. USB in, at room temperature: under 0.5 V across the
+     1 kΩ, while +5V still reads as before. About 4 V: D19 is shorted or bridged. In between: it is warm or
+     leaks too much, so let it cool and measure again. Without the 1 kΩ its leakage alone can read more.
+   - In both cases USB out, the stop lead off, and the two wires back on the supply, polarity checked. Step
+     10 then shows that they still have contact in J4.
 10. Limit 0.5 A. Oscilloscope on +5V, single shot, trigger at 5.3 V. Switch the 12 V on with USB in: the
     peak stays under 5.5 V, and +5V then reads 4.9 to 5.1 V. This once: normally the 12 V comes first.
     Switch the 12 V off, wait 10 s, and repeat with the trigger halfway between the two readings of +5V: it
@@ -175,6 +185,7 @@ its supply (D18), filament lamps, INT, SYNC, I2C, the inputs held at 30 V, and a
 | 5: inputs 1 to 4 at 5 V / 11 V | under 0.5 V / over 3 V | | |
 | 6 and 7: load on 1 to 4 at 12 V, stop open / closed | 0 V / 11.5 to 12.5 V | | |
 | 8: J4 pin 2 with a supply on `VF` | under 0.5 V | | |
+| 9: the 12 V supply's wires on USB alone, 1 kΩ | under 0.5 V | | |
 | 10: peak on +5V | under 5.5 V | | |
 | 14: highest drop / temperature at 0.7 A | 0.21 V / under 85 °C | | |
 | 15: `VF` / D17 / F1 | over 11 V / under 85 °C | | |
