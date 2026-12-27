@@ -85,8 +85,12 @@ the line goes off too, the outputs go off, and can come back by themselves with 
 the bus goes off, and comes on again by itself when the 12 V returns. Press the stop, or take USB out,
 before you switch the 12 V on again.
 
-Firmware: none yet (`firmware/` holds a placeholder). A sketch must read the
-e-stop (D2 on a Nano) with no internal pull-up, as
+Firmware: `firmware/` holds a sketch for the bench, not a product. It prints the
+inputs once a second, and switches the outputs on single characters from the
+serial monitor (`x`: all four off), for steps 9 to 14 of
+[Testing](docs/testing.md). It has not run on hardware. It cannot see the 12 V or
+the field supply: no pin of the Nano does. Any other sketch must read the e-stop
+(D2 on a Nano) with no internal pull-up, as
 [Slice firmware](https://github.com/feastorg/bread-infra/blob/main/spec/slice/firmware.md#e-stop-input)
 requires of a G3 board.
 
