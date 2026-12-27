@@ -1,59 +1,179 @@
 ---
 title: "Testing Instructions"
-description: "Hardware and firmware testing checklist and procedures."
+description: "First power-up and first checks for the industrial digital I/O slice."
 ---
 
-Testing procedures for this Slice. Covers manual validation and optional automated checks.
+# Testing
 
-## ✅ Hardware Checklist
+The board is not built, so nothing has been measured. If a step fails, switch off, do what it says, and
+repeat it before you go on. Values marked "calculated" are mine.
 
-- [ ] Visual inspection (solder joints, polarity, orientation)
-- [ ] No shorts across power rails
-- [ ] All headers and connectors populated
+- **Sketch:** there is no firmware yet. Steps 1 to 11 need none. Steps 12 to 15 need a short test sketch:
+  first A0 to A3 to outputs, LOW; D2 and D6 to D9 plain inputs, **no pull-ups**; the characters `1` to `4`
+  on serial switch A0 to A3 on and off; when D2 is LOW, all four go LOW and stay LOW until the next
+  character; each second it prints D2 and D6 to D9; the LED on D5 is red while D2 is LOW, else green. It
+  leaves D3 and D4 alone: they are INT and SYNC.
+- **You need** a 5 V Nano; a 12 V bench supply and a **second bench supply** that can be set from 3 V to 12
+  V or more, both with a current limit and an output switch; a meter; an oscilloscope; a 2.54 mm shunt for
+  JP1; short wires for J2, J3 and the Nano's socket; 220 Ω, 5 W; 10 Ω, 50 W in a metal case, screwed to a
+  metal plate; 1 kΩ on two clip leads with a switch, the **stop lead**; a thermometer (infrared, or a probe
+  under insulating tape); and at the end a Loaf with its e-stop wired.
+- **What can hurt:** nothing protects against reversed polarity on J4. The outputs have no short-circuit
+  protection: the limit of the second supply does that job here. The resistors get hot enough to burn.
+  **Never put mains on J1, J2 or J3.**
+- **"Switch off"** means: the second supply, then USB out, then the 12 V. Wait until +5V and `VF` read under
+  1 V. **The e-stop does not take the voltage off `VF`. Only the supply's switch does.**
+- **If something smokes or gets hot: both supplies off at their output switches (in the Loaf, its supply
+  too), then USB.**
+- **Where to clip.** GND is J4 pins 1, 5 and 10, the `G` terminals of J3 and J1's `0V`: they are joined. The
+  oscilloscope's ground is earthed and goes to GND only, never to an IN or OUT terminal.
+- **The second supply must float** in steps 4 and 5. With it unplugged from the board, measure from its plus
+  and its minus to the earth pin of its mains plug: both open. If a metal link joins minus to earth, take it
+  off.
 
-## ⚡ Power-On Verification
+## Before power
 
-1. Apply logic power (e.g., 5V).
-2. Confirm LED heartbeat (if present).
-3. Measure voltage rails at test points.
-4. With this Slice alone on the Loaf and nothing on its outputs: USB in, then switch the 12 V on, with
-   an oscilloscope on +5V. The peak stays under 5.5 V. This once: normally switch the Loaf on first.
+1. **Look.** Lay the board on something that does not conduct, with the Nano out of its socket and no shunt
+   on JP1. JP6, "OPEN IN LOAF", is open and stays open. U6 to U9: pin 1 at its mark. C8's black stripe is
+   toward J1. D1 shines out over the nearest board edge, its pin 1 at the end nearer the bus socket.
+2. **Measure,** meter on ohms. A climbing reading can take a minute.
 
-## 📟 Functional Tests
+   | Red lead | Black lead | Good | If not |
+   | --- | --- | --- | --- |
+   | J4 pin 2 (12V) | GND | climbs above 10 kΩ | near 0: a short near U1, C1 or F1 |
+   | +5V (Nano socket, 5V) | GND | climbs above 1 kΩ | near 0: a short near U1, L1 or D1 |
+   | U1 pin 1 (back, at `*`), on the pin itself | +5V | under 1 Ω | solder it: without it +5V can rise far above 5 V |
+   | J1 `+24V` | J1 `0V` | climbs above 10 kΩ | near 0: D4, C8, C9 or Q1 |
+   | J2 `VF` | GND | above 10 kΩ | D18 is turned round and shorts the field supply |
+   | J2, each `+` | the `-` of the same number | above 1 MΩ | its D13 to D16 is turned round, or its relay is wrong |
+   | J3, each `+` | the `-` of the same number | 3.7 to 4.1 kΩ | open: R19 to R22. Less: that input's zener |
+   | J3, each `-` | GND | open | not isolated: look for solder at U2 to U5 |
 
-| Test        | Method                            | Expected Result                     |
-| ----------- | --------------------------------- | ----------------------------------- |
-| UART output | Connect USB-Serial, open terminal | Data output at expected baud rate   |
-| Input test  | Drive digital input               | MCU registers or reacts accordingly |
-| Output test | Scope or multimeter at output     | Output toggles or changes as coded  |
+## First power
 
-## r2 Checks
+Off the Loaf, J1 to J3 empty, Nano out, no shunt on JP1. 12 V supply: minus to J4 pin 1 ("GND"), plus to J4
+pin 2 ("12V"), **limit 0.1 A**. Check the polarity at the wire ends with the meter first. Pin 3, beside the
+plus, is the bus clock: 12 V must not touch it. Use the output switch, not a live plug.
 
-Each checks a change made in r2 ([revision plan](revision-r2.md)).
+3. Set 6 V and switch on: +5V stays near 0 V. Raise it slowly to 12 V: +5V comes at 7.1 to 8.1 V and reads
+   4.9 to 5.1 V. The supply shows under 10 mA (calculated). Lower it: +5V goes at 6.1 to 7.4 V.
+   - +5V above 5.3 V: the 12 V off at once, then check U1's pin 1. From 5.1 to 5.3 V: write it down and go
+     on.
+   - Supply at its limit: back to step 2. +5V missing or late: check R23, R24, U1 and L1.
 
-| Test | Method | Expected result |
-| --- | --- | --- |
-| Input threshold | Sweep `IN1+` to `IN1-` from 0 to 30 V; read D9 | Low below ~7 V, high from 11 V; repeat for IN2–IN4 |
-| Reversed input | Apply 24 V with `IN1+` negative | No damage; D9 stays low |
-| Input resistor heat | 30 V on an input for 10 min, then reversed for 10 min | R3/R5/R7/R9 (0.18 W, 0.30 W reversed) and R19-R22 (0.24 W) warm, not hot; all are 0.5 W |
-| Two-wire sensor leakage | 1.5 mA from a current source into `IN1+` | D9 low; 5.5 to 6.2 V across the input |
-| E-stop interlock | Outputs on, then pull bus pin 6 low | All four relays open; firmware still reads D2 low |
-| E-stop open line | Outputs on, then unplug the bus E-stop (pin 6 floating) | All four relays open; D2 reads low |
-| BENCH link | Off the Loaf, bridge JP6 | ESTOP_OK high; outputs follow A0–A3 |
-| Field supply reversed | Its 0 V joined to nothing else, not to the Loaf's supply or a laptop. Current limit 100 mA. Reverse the 24 V supply on J1 | Nothing conducts, no damage; C8 sees no reverse voltage |
-| VFIELD source | JP1 on 1–2, then 2–3 | `VF` terminals at the J1 supply, then at about 11.7 V |
-| Short on VF from the bus | JP1 on 2–3, bus supply limited to 6 A, short `VF` to `GND` | F1 trips within seconds and resets after a minute without supply. Then repeat "Supply on VF by mistake" |
-| Bus feed at its limit | JP1 on 2–3, 1.2 A from `VF`, closed case, until it settles; then 2.5 A | D17 under 80 °C at 1.2 A; F1 trips at 2.5 A before D17 passes 150 °C |
-| Supply on VF by mistake | Board cold (D17 leaks milliamperes when hot). JP1 on 2–3, bus unpowered, 24 V limited to 100 mA on `VF` | The bus +12 V stays under 0.5 V |
-| Field supply lost under a coil | Relay coil without a diode on OUT1, on; pull J1's + lead; scope `VF` | Never below -1.5 V |
-| Wet output | `VF` linked to `OUT1+`, load from `OUT1-` to a J3 `GND` terminal | Load switches with A0 |
+## Functions, without the Nano
 
-## 🔁 Firmware Regression (if present)
+Wires in the Nano's socket stand in for the sketch. Count the holes from the end away from "USB". J4's side:
+D6 to D9 are the 9th to 12th (inputs 4, 3, 2, 1). J2's side: 5V is the 4th, A3 to A0 are the 9th to 12th
+(outputs 4, 3, 2, 1). Put a wire in, or take it out, only when switched off.
 
-```bash
-pio run -t test
-```
+4. **A reversed field supply.** Switch off and take the 12 V supply's wires off J4. Shunt on JP1 over "24V"
+   and "VF". Second supply at 12 V, limit 20 mA, joined to nothing else: **plus to J1 `0V`, minus to
+   `+24V`.** Switch on: it shows under 1 mA, and `VF` stays within 1 V of `0V`. Switch off, set the wires
+   right, plus to `+24V`, and switch on: `VF` reads 12 V, or the first half proves nothing.
+   - Current or voltage in the first half: Q1 or D3 is wrong. Do not go on. In both cases switch off, and
+     take the wires off J1.
+5. **Inputs.** 12 V supply back on J4 as in step 3, no wire on any `G`. Second supply, limit 30 mA: plus to
+   J3 `1+`, minus to `1-`. Read D9 to GND: under 0.5 V at 5 V, over 3 V at 11 V and above. D6 to D8 stay at
+   0 V. If the supply reaches 24 V, it shows 11 to 13 mA there (calculated).
+   - Set 0 V, switch off, swap the two wires, and raise it again: D9 stays at 0 V.
+   - Then the same, without the swap, for `2+`/`2-` and D8, `3+`/`3-` and D7, `4+`/`4-` and D6.
+   - On at 5 V: that input's zener, D5 to D8. Never on: its D9 to D12, or its optocoupler, U2 to U5.
+   - Then switch off and take the wires off J3.
+6. **The hardware stop, without firmware.** Second supply at 12 V, limit 0.3 A: minus to J1 `0V`, plus to
+   `+24V`, shunt on "24V" and "VF". On J2 a wire from `VF` to `1+`, and the 220 Ω from `1-` to a `G` of J3.
+   A wire in the socket from A0 to 5V: the output is asked to be on. The stop lead is not connected. Switch
+   on. **The resistor stays at 0 V,** while J2 `1+` reads 12 V.
+   - Switch off, and clip the stop lead, closed, from 5V to J4 pin 6 ("ESTOP"). Switch on: 11.5 to 12.5 V on
+     the resistor, about 0.05 A. Open the lead: 0 V at once. **Close it: the output comes back by itself.**
+     The hardware does not remember a stop, so the sketch has to.
+   - On without the stop lead: the stop does not work. Check U10, Q2 and JP6, and go no further. Never on:
+     J4 pin 6 should read about 4.9 V, and A0 5 V. Then check U6 and R10.
+7. **The other outputs.** Switch off, and move three things together: the wire from `VF`, the resistor and
+   the wire at A0. `2+`, `2-` and A1, then `3+`, `3-` and A2, then `4+`, `4-` and A3. Each does the same as
+   in step 6, with the lead closed and open. Last, the wire back to A0, the load still on output 4: 0 V.
+   - The wrong output, or two together: look for a solder bridge at U6 to U9. In both cases switch off, and
+     take the resistor, the wires on J1, J2 and in the socket, and the stop lead off.
+8. **A field supply on `VF` by mistake.** Take the 12 V supply's wires off J4, and clip the 1 kΩ of the stop
+   lead, closed, from J4 pin 2 to pin 1: it carries D17's own leakage. Shunt on "VF" and "12V". Second
+   supply at 12 V, limit 0.1 A: plus to a `VF`, minus to `G`. Switch on: `VF` reads 12 V, and J4 pin 2 stays
+   under 0.5 V. More: D17 is wrong, and this board would feed a Loaf from the field. Do not use it.
+   - In both cases switch off, and take the 1 kΩ and the wires off. No supply belongs on `VF` again.
+9. **`VF` from the bus.** 12 V supply back on J4, limit 0.3 A, the shunt as in step 8. The 220 Ω from `VF`
+   to `G`. Switch on: `VF` reads 11.3 to 11.9 V. 0 V: check F1 and D17. Then switch off, and take the 220 Ω
+   and the shunt off.
 
-## 📷 Test Setup
+## USB and 12 V together
 
-<!-- insert annotated image of bench setup under docs/assets/ and insert here -->
+10. Put the Nano in, its USB socket over the word "USB", all wires out of the socket first. Load the test
+    sketch over USB, the 12 V off: +5V reads 4.3 to 5.0 V. Less: USB out, back to step 2.
+11. Limit 0.5 A. Oscilloscope on +5V, single shot, trigger at 5.3 V. Switch the 12 V on with USB in: the
+    peak stays under 5.5 V, and +5V then reads 4.9 to 5.1 V. This once: normally the 12 V comes first.
+    Switch the 12 V off, wait 10 s, and repeat with the trigger halfway between the two readings of +5V: it
+    must fire, or the first result proves nothing. Take the oscilloscope off.
+    - Above 5.5 V: check R23 and R24, and until then never have USB and 12 V on together.
+
+## E-stop, with the sketch
+
+From here on: 12 V on first, then USB, then the second supply.
+
+12. J1 to J3 empty, no stop lead: D2 prints LOW and the LED is red. Switch off, clip the stop lead as in
+    step 6, from the Nano's 5V pin, and check that it touches no other pin. Switch on: D2 HIGH, LED green.
+    - LED dark: check D1. D2 always LOW: check R16.
+13. Switch off, and set up output 1 with J1, the shunt and the 220 Ω as in step 6. Switch on: 0 V on the
+    resistor. Send `1`: 11.5 to 12.5 V. Open the stop lead: 0 V, LED red. Close it: green, and **the
+    resistor stays at 0 V** until the next `1`. If it comes back by itself, correct the sketch before you go
+    on.
+    - `1` again, then press the Nano's reset button: 0 V, and it stays there. If not: do not use the sketch.
+14. **In the Loaf,** no other Slice in it. Switch off, and take the 12 V supply's wires and the stop lead
+    off. J1 and the 220 Ω stay. JP6 is open. Seat the Slice with the Loaf off and its stop pressed. Loaf on,
+    USB, second supply: LED red, 0 V on the resistor, also after `1`. Release: green, still 0 V. `1`: about
+    12 V. Press: 0 V. Release: it stays at 0 V. Not red with the stop pressed: look at JP6.
+    - Take USB out, then the Loaf off: 0 V. Loaf on: still 0 V. If not: do not use the sketch.
+    - Then second supply off, Loaf off, take the Slice out and all wires off.
+
+## At its limits
+
+On the bench again, everything off.
+
+15. **Four outputs at 0.7 A.** J1 empty, no shunt. **Turn the second supply's limit down to 0.7 A, and set 3
+    V, before you connect it.** All in series: its plus to J2 `1+`, `1-` to `2+`, `2-` to `3+`, `3-` to
+    `4+`, `4-` to its minus. The 12 V, USB and the stop lead as in step 12. All four OFF: 0 A, or a pair is
+    connected the wrong way round and conducts all the time. `1` to `4` on: 0.7 A. Each pair, `+` to `-`,
+    reads 0.21 V or less at the start (0.3 Ω, Omron's limit). One reads far more: solder that relay again.
+    - 30 minutes. **Second supply off at 85 °C on U6 to U9,** my own limit. Write the temperature down: over
+      50 °C at the relay, Omron allows less than 0.7 A.
+    - Then switch off, let it cool, and take the wires off.
+16. **`VF` from the bus at its limit.** 12 V supply: plus to J4 pins 2 **and** 9, minus to pins 1, 5 **and**
+    10, limit 2 A, polarity checked again. Shunt on "VF" and "12V". The 10 Ω from `VF` to `G`. Switch on:
+    1.1 to 1.2 A more than without it, about 13 W (calculated): do not touch the resistor. 30 minutes: D17
+    and F1, on the back, stay under 85 °C, my own limit, and `VF` over 11 V. If not: use less than 1.2 A.
+    - **If you have an electronic load,** it replaces the 10 Ω. Everything off, load at constant current and
+      0 A, its plus to `VF`, its minus to `G`: that is GND, so it may be earthed. Switch on, then slowly to
+      1.2 A, and back to 0 A before you switch off or after any stop. 25 W is enough. `VF` reads as with the
+      resistor.
+    - In both cases switch off, let it cool, and take the resistor or the load, and the shunt, off.
+17. **Inputs at 30 V.** The 12 V supply is not needed, so take it off J4. One supply, or both in series if
+    both float, as far as they go but 30 V at most, limit 0.1 A: plus to all four `+` of J3, minus to all
+    four `-`. At 30 V about 65 mA (calculated). Ten minutes, then switch off, swap the wires, and ten more.
+    R3, R5, R7, R9 and, on the back, R19 to R22 stay under 85 °C. Then switch off and take the wires off.
+
+**A board that passes this page is still not ready for** mains, or for stopping anything dangerous by
+itself: a shorted load can weld a relay on. Not tested: a short on `VF` (F1), 2 A from J1, a coil that loses
+its supply (D18), filament lamps, INT, SYNC, I2C, a closed case, and anything above the voltage you reached.
+
+## Results
+
+| What (step first) | Expected | Read | Date |
+| --- | --- | --- | --- |
+| Board number, sketch, instruments, highest field voltage | | | |
+| 3: +5V comes, reads, goes | 7.1 to 8.1 V, 4.9 to 5.1 V, 6.1 to 7.4 V | | |
+| 5: inputs 1 to 4 at 5 V / 11 V | under 0.5 V / over 3 V | | |
+| 6 and 7: load on 1 to 4, stop open / closed | 0 V / 11.5 to 12.5 V | | |
+| 8: J4 pin 2 with a supply on `VF` | under 0.5 V | | |
+| 9: `VF` from the bus, 220 Ω | 11.3 to 11.9 V | | |
+| 11: peak on +5V | under 5.5 V | | |
+| 15: highest drop / temperature at 0.7 A | 0.21 V / under 85 °C | | |
+| 16: `VF` / D17 / F1 | over 11 V / under 85 °C | | |
+| 17: hottest resistor | under 85 °C | | |
+| 4, 12, 13 and 14: as written | yes | | |
