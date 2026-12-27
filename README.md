@@ -178,7 +178,10 @@ Bus E_STOP (J4 pin 6) reaches a 100k pull-down (R17) through R14 (1k), so an
 open, low or unplugged line is a stop. U10 (74LVC1G17) buffers it to
 ESTOP_OK, which drives Q2: Q2 closes the common return of all four output
 relay LEDs, so a stop, or a Slice pulled from the bus, turns every output off
-whatever the Nano does. The Nano reads ESTOP_OK on D2 through R16 (1k). JP6
+whatever the Nano does.
+**When the stop is released, every output that the Nano still holds HIGH comes
+back by itself.** A sketch must set A0 to A3 LOW on a stop and wait for a new
+command. The Nano reads ESTOP_OK on D2 through R16 (1k). JP6
 (BENCH, a solder jumper, open by default and marked OPEN IN LOAF) pulls the
 line high through R18 (10k) for use off the Loaf; leave it open in a Loaf.
 
